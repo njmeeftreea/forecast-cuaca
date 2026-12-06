@@ -1,0 +1,841 @@
+tanggal,kota,latitude,longitude,tipe_data,pm25_nilai,ci_bawah,ci_atas,status_kualitas,curah_hujan,kecepatan_angin,mape_sarimax
+2026-06-04,Bandung,-6.9175,107.6191,Aktual,106.41,,,Tidak Sehat,0.6,7.9,14.97
+2026-06-05,Bandung,-6.9175,107.6191,Aktual,73.53,,,Tidak Sehat,0.8,10.8,14.97
+2026-06-06,Bandung,-6.9175,107.6191,Aktual,90.56,,,Tidak Sehat,0.0,9.1,14.97
+2026-06-07,Bandung,-6.9175,107.6191,Aktual,75.53,,,Tidak Sehat,0.0,9.6,14.97
+2026-06-08,Bandung,-6.9175,107.6191,Aktual,69.67,,,Tidak Sehat,0.0,12.2,14.97
+2026-06-09,Bandung,-6.9175,107.6191,Aktual,104.36,,,Tidak Sehat,0.0,12.4,14.97
+2026-06-10,Bandung,-6.9175,107.6191,Aktual,84.87,,,Tidak Sehat,0.0,11.3,14.97
+2026-06-11,Bandung,-6.9175,107.6191,Aktual,92.69,,,Tidak Sehat,2.3,12.5,14.97
+2026-06-12,Bandung,-6.9175,107.6191,Aktual,107.29,,,Tidak Sehat,0.0,6.8,14.97
+2026-06-13,Bandung,-6.9175,107.6191,Aktual,87.47,,,Tidak Sehat,3.8,7.8,14.97
+2026-06-14,Bandung,-6.9175,107.6191,Aktual,60.33,,,Tidak Sehat,0.3,7.6,14.97
+2026-06-15,Bandung,-6.9175,107.6191,Aktual,80.52,,,Tidak Sehat,2.3,7.8,14.97
+2026-06-16,Bandung,-6.9175,107.6191,Aktual,73.21,,,Tidak Sehat,0.0,10.5,14.97
+2026-06-17,Bandung,-6.9175,107.6191,Aktual,93.43,,,Tidak Sehat,1.4,11.1,14.97
+2026-06-18,Bandung,-6.9175,107.6191,Aktual,95.29,,,Tidak Sehat,0.1,11.8,14.97
+2026-06-19,Bandung,-6.9175,107.6191,Aktual,82.29,,,Tidak Sehat,0.8,8.3,14.97
+2026-06-20,Bandung,-6.9175,107.6191,Aktual,89.02,,,Tidak Sehat,0.7,10.8,14.97
+2026-06-21,Bandung,-6.9175,107.6191,Aktual,86.29,,,Tidak Sehat,1.5,10.5,14.97
+2026-06-22,Bandung,-6.9175,107.6191,Aktual,86.06,,,Tidak Sehat,2.2,13.5,14.97
+2026-06-23,Bandung,-6.9175,107.6191,Aktual,78.48,,,Tidak Sehat,14.7,8.0,14.97
+2026-06-24,Bandung,-6.9175,107.6191,Aktual,100.2,,,Tidak Sehat,0.5,9.9,14.97
+2026-06-25,Bandung,-6.9175,107.6191,Aktual,94.18,,,Tidak Sehat,3.4,9.6,14.97
+2026-06-26,Bandung,-6.9175,107.6191,Aktual,93.61,,,Tidak Sehat,0.8,9.1,14.97
+2026-06-27,Bandung,-6.9175,107.6191,Aktual,89.3,,,Tidak Sehat,0.6,10.5,14.97
+2026-06-28,Bandung,-6.9175,107.6191,Aktual,78.54,,,Tidak Sehat,0.3,8.4,14.97
+2026-06-29,Bandung,-6.9175,107.6191,Aktual,84.43,,,Tidak Sehat,0.0,10.6,14.97
+2026-06-30,Bandung,-6.9175,107.6191,Aktual,81.55,,,Tidak Sehat,0.0,9.3,14.97
+2026-07-01,Bandung,-6.9175,107.6191,Aktual,78.4,,,Tidak Sehat,0.0,12.5,14.97
+2026-07-02,Bandung,-6.9175,107.6191,Aktual,92.44,,,Tidak Sehat,0.0,11.3,14.97
+2026-07-03,Bandung,-6.9175,107.6191,Aktual,119.95,,,Tidak Sehat,2.0,9.4,14.97
+2026-07-04,Bandung,-6.9175,107.6191,Aktual,90.37,,,Tidak Sehat,1.4,8.2,14.97
+2026-07-05,Bandung,-6.9175,107.6191,Aktual,95.58,,,Tidak Sehat,0.0,8.1,14.97
+2026-07-06,Bandung,-6.9175,107.6191,Aktual,80.97,,,Tidak Sehat,0.0,10.0,14.97
+2026-07-07,Bandung,-6.9175,107.6191,Aktual,81.88,,,Tidak Sehat,0.0,15.6,14.97
+2026-07-08,Bandung,-6.9175,107.6191,Aktual,66.83,,,Tidak Sehat,0.0,11.4,14.97
+2026-07-09,Bandung,-6.9175,107.6191,Aktual,69.03,,,Tidak Sehat,0.0,13.4,14.97
+2026-07-10,Bandung,-6.9175,107.6191,Aktual,63.92,,,Tidak Sehat,0.0,11.5,14.97
+2026-07-11,Bandung,-6.9175,107.6191,Aktual,74.18,,,Tidak Sehat,0.0,13.5,14.97
+2026-07-12,Bandung,-6.9175,107.6191,Aktual,94.62,,,Tidak Sehat,0.0,13.0,14.97
+2026-07-13,Bandung,-6.9175,107.6191,Aktual,90.25,,,Tidak Sehat,0.0,13.8,14.97
+2026-07-14,Bandung,-6.9175,107.6191,Aktual,95.5,,,Tidak Sehat,0.3,13.8,14.97
+2026-07-15,Bandung,-6.9175,107.6191,Aktual,92.34,,,Tidak Sehat,2.6,9.6,14.97
+2026-07-16,Bandung,-6.9175,107.6191,Aktual,90.92,,,Tidak Sehat,1.1,10.1,14.97
+2026-07-17,Bandung,-6.9175,107.6191,Aktual,90.97,,,Tidak Sehat,0.9,9.7,14.97
+2026-07-18,Bandung,-6.9175,107.6191,Aktual,105.51,,,Tidak Sehat,0.0,10.7,14.97
+2026-07-19,Bandung,-6.9175,107.6191,Aktual,82.03,,,Tidak Sehat,0.0,13.2,14.97
+2026-07-20,Bandung,-6.9175,107.6191,Aktual,65.4,,,Tidak Sehat,0.9,11.0,14.97
+2026-07-21,Bandung,-6.9175,107.6191,Aktual,66.07,,,Tidak Sehat,1.6,13.9,14.97
+2026-07-22,Bandung,-6.9175,107.6191,Aktual,67.2,,,Tidak Sehat,0.0,14.3,14.97
+2026-07-23,Bandung,-6.9175,107.6191,Aktual,67.19,,,Tidak Sehat,0.1,11.6,14.97
+2026-07-24,Bandung,-6.9175,107.6191,Aktual,57.98,,,Tidak Sehat,0.0,16.7,14.97
+2026-07-25,Bandung,-6.9175,107.6191,Aktual,54.58,,,Tidak Sehat (Kelompok Sensitif),0.0,15.7,14.97
+2026-07-26,Bandung,-6.9175,107.6191,Aktual,56.67,,,Tidak Sehat,0.0,14.2,14.97
+2026-07-27,Bandung,-6.9175,107.6191,Aktual,62.42,,,Tidak Sehat,0.0,10.6,14.97
+2026-07-28,Bandung,-6.9175,107.6191,Aktual,74.27,,,Tidak Sehat,0.0,13.7,14.97
+2026-07-29,Bandung,-6.9175,107.6191,Aktual,83.98,,,Tidak Sehat,0.8,8.4,14.97
+2026-07-30,Bandung,-6.9175,107.6191,Aktual,85.37,,,Tidak Sehat,1.7,10.2,14.97
+2026-07-31,Bandung,-6.9175,107.6191,Aktual,90.61,,,Tidak Sehat,1.3,7.7,14.97
+2026-08-01,Bandung,-6.9175,107.6191,Aktual,93.62,,,Tidak Sehat,1.3,7.5,14.97
+2026-08-02,Bandung,-6.9175,107.6191,Aktual,82.56,,,Tidak Sehat,2.7,7.4,14.97
+2026-08-03,Bandung,-6.9175,107.6191,Aktual,93.72,,,Tidak Sehat,2.9,14.1,14.97
+2026-08-04,Bandung,-6.9175,107.6191,Aktual,92.68,,,Tidak Sehat,0.6,11.6,14.97
+2026-08-05,Bandung,-6.9175,107.6191,Aktual,75.01,,,Tidak Sehat,0.0,10.1,14.97
+2026-08-06,Bandung,-6.9175,107.6191,Aktual,88.33,,,Tidak Sehat,0.2,13.3,14.97
+2026-08-07,Bandung,-6.9175,107.6191,Aktual,83.57,,,Tidak Sehat,0.0,14.8,14.97
+2026-08-08,Bandung,-6.9175,107.6191,Aktual,94.57,,,Tidak Sehat,0.0,8.4,14.97
+2026-08-09,Bandung,-6.9175,107.6191,Aktual,90.38,,,Tidak Sehat,0.0,11.0,14.97
+2026-08-10,Bandung,-6.9175,107.6191,Aktual,103.19,,,Tidak Sehat,0.0,12.2,14.97
+2026-08-11,Bandung,-6.9175,107.6191,Aktual,99.18,,,Tidak Sehat,0.0,12.9,14.97
+2026-08-12,Bandung,-6.9175,107.6191,Aktual,95.23,,,Tidak Sehat,0.0,11.2,14.97
+2026-08-13,Bandung,-6.9175,107.6191,Aktual,90.47,,,Tidak Sehat,0.0,10.3,14.97
+2026-08-14,Bandung,-6.9175,107.6191,Aktual,92.24,,,Tidak Sehat,0.4,13.1,14.97
+2026-08-15,Bandung,-6.9175,107.6191,Aktual,103.59,,,Tidak Sehat,2.1,7.2,14.97
+2026-08-16,Bandung,-6.9175,107.6191,Aktual,100.42,,,Tidak Sehat,0.6,12.1,14.97
+2026-08-17,Bandung,-6.9175,107.6191,Aktual,100.65,,,Tidak Sehat,0.6,8.8,14.97
+2026-08-18,Bandung,-6.9175,107.6191,Aktual,78.17,,,Tidak Sehat,0.1,14.5,14.97
+2026-08-19,Bandung,-6.9175,107.6191,Aktual,84.14,,,Tidak Sehat,0.4,10.6,14.97
+2026-08-20,Bandung,-6.9175,107.6191,Aktual,86.79,,,Tidak Sehat,0.0,6.6,14.97
+2026-08-21,Bandung,-6.9175,107.6191,Aktual,98.96,,,Tidak Sehat,0.0,8.8,14.97
+2026-08-22,Bandung,-6.9175,107.6191,Aktual,104.87,,,Tidak Sehat,1.8,10.1,14.97
+2026-08-23,Bandung,-6.9175,107.6191,Aktual,95.71,,,Tidak Sehat,0.3,10.9,14.97
+2026-08-24,Bandung,-6.9175,107.6191,Aktual,85.33,,,Tidak Sehat,0.0,8.7,14.97
+2026-08-25,Bandung,-6.9175,107.6191,Aktual,70.62,,,Tidak Sehat,1.0,7.9,14.97
+2026-08-26,Bandung,-6.9175,107.6191,Aktual,70.81,,,Tidak Sehat,3.2,6.1,14.97
+2026-08-27,Bandung,-6.9175,107.6191,Aktual,78.02,,,Tidak Sehat,0.6,12.1,14.97
+2026-08-28,Bandung,-6.9175,107.6191,Aktual,72.08,,,Tidak Sehat,0.0,15.0,14.97
+2026-08-29,Bandung,-6.9175,107.6191,Aktual,87.42,,,Tidak Sehat,0.0,14.6,14.97
+2026-08-30,Bandung,-6.9175,107.6191,Aktual,81.32,,,Tidak Sehat,0.3,14.5,14.97
+2026-08-31,Bandung,-6.9175,107.6191,Aktual,83.94,,,Tidak Sehat,1.4,9.7,14.97
+2026-09-01,Bandung,-6.9175,107.6191,Aktual,90.8,,,Tidak Sehat,0.0,8.7,14.97
+2026-09-02,Bandung,-6.9175,107.6191,Aktual,89.9,,,Tidak Sehat,0.0,8.5,14.97
+2026-09-03,Bandung,-6.9175,107.6191,Aktual,95.84,,,Tidak Sehat,0.4,9.7,14.97
+2026-09-04,Bandung,-6.9175,107.6191,Aktual,103.65,,,Tidak Sehat,0.0,10.6,14.97
+2026-09-05,Bandung,-6.9175,107.6191,Aktual,64.14,,,Tidak Sehat,0.0,21.8,14.97
+2026-09-06,Bandung,-6.9175,107.6191,Aktual,58.06,,,Tidak Sehat,0.0,11.7,14.97
+2026-09-07,Bandung,-6.9175,107.6191,Aktual,68.99,,,Tidak Sehat,0.0,11.9,14.97
+2026-09-08,Bandung,-6.9175,107.6191,Aktual,117.85,,,Tidak Sehat,3.1,8.4,14.97
+2026-09-09,Bandung,-6.9175,107.6191,Aktual,76.6,,,Tidak Sehat,4.4,9.0,14.97
+2026-09-10,Bandung,-6.9175,107.6191,Aktual,97.57,,,Tidak Sehat,6.8,7.2,14.97
+2026-09-11,Bandung,-6.9175,107.6191,Aktual,100.0,,,Tidak Sehat,0.0,7.3,14.97
+2026-09-12,Bandung,-6.9175,107.6191,Aktual,98.2,,,Tidak Sehat,0.0,9.1,14.97
+2026-09-13,Bandung,-6.9175,107.6191,Aktual,91.66,,,Tidak Sehat,0.0,13.0,14.97
+2026-09-14,Bandung,-6.9175,107.6191,Aktual,84.67,,,Tidak Sehat,0.0,10.0,14.97
+2026-09-15,Bandung,-6.9175,107.6191,Aktual,76.54,,,Tidak Sehat,0.0,14.3,14.97
+2026-09-16,Bandung,-6.9175,107.6191,Aktual,86.34,,,Tidak Sehat,0.7,10.5,14.97
+2026-09-17,Bandung,-6.9175,107.6191,Aktual,90.85,,,Tidak Sehat,0.8,9.5,14.97
+2026-09-18,Bandung,-6.9175,107.6191,Aktual,79.38,,,Tidak Sehat,3.9,9.0,14.97
+2026-09-19,Bandung,-6.9175,107.6191,Aktual,86.44,,,Tidak Sehat,3.0,11.9,14.97
+2026-09-20,Bandung,-6.9175,107.6191,Aktual,91.72,,,Tidak Sehat,0.3,8.9,14.97
+2026-09-21,Bandung,-6.9175,107.6191,Aktual,95.58,,,Tidak Sehat,2.3,9.3,14.97
+2026-09-22,Bandung,-6.9175,107.6191,Aktual,101.03,,,Tidak Sehat,1.4,13.9,14.97
+2026-09-23,Bandung,-6.9175,107.6191,Aktual,104.73,,,Tidak Sehat,1.3,11.1,14.97
+2026-09-24,Bandung,-6.9175,107.6191,Aktual,99.05,,,Tidak Sehat,1.9,11.5,14.97
+2026-09-25,Bandung,-6.9175,107.6191,Aktual,118.55,,,Tidak Sehat,4.1,5.9,14.97
+2026-09-26,Bandung,-6.9175,107.6191,Aktual,114.51,,,Tidak Sehat,3.5,10.1,14.97
+2026-09-27,Bandung,-6.9175,107.6191,Aktual,110.09,,,Tidak Sehat,2.7,8.8,14.97
+2026-09-28,Bandung,-6.9175,107.6191,Aktual,86.91,,,Tidak Sehat,3.3,6.9,14.97
+2026-09-29,Bandung,-6.9175,107.6191,Aktual,96.48,,,Tidak Sehat,1.8,8.8,14.97
+2026-09-30,Bandung,-6.9175,107.6191,Aktual,93.7,,,Tidak Sehat,6.8,12.6,14.97
+2026-10-01,Bandung,-6.9175,107.6191,Aktual,88.78,,,Tidak Sehat,0.4,10.4,14.97
+2026-10-02,Bandung,-6.9175,107.6191,Aktual,95.78,,,Tidak Sehat,1.6,7.3,14.97
+2026-10-03,Bandung,-6.9175,107.6191,Aktual,85.05,,,Tidak Sehat,0.1,10.5,14.97
+2026-10-04,Bandung,-6.9175,107.6191,Aktual,80.48,,,Tidak Sehat,3.4,9.9,14.97
+2026-10-05,Bandung,-6.9175,107.6191,Aktual,77.33,,,Tidak Sehat,1.1,10.3,14.97
+2026-10-06,Bandung,-6.9175,107.6191,Aktual,80.3,,,Tidak Sehat,0.0,6.8,14.97
+2026-10-07,Bandung,-6.9175,107.6191,Aktual,91.93,,,Tidak Sehat,0.5,10.4,14.97
+2026-10-08,Bandung,-6.9175,107.6191,Aktual,104.75,,,Tidak Sehat,1.3,7.6,14.97
+2026-10-09,Bandung,-6.9175,107.6191,Aktual,109.2,,,Tidak Sehat,7.3,8.0,14.97
+2026-10-10,Bandung,-6.9175,107.6191,Aktual,88.5,,,Tidak Sehat,0.4,7.8,14.97
+2026-10-11,Bandung,-6.9175,107.6191,Aktual,108.71,,,Tidak Sehat,0.3,9.6,14.97
+2026-10-12,Bandung,-6.9175,107.6191,Aktual,85.5,,,Tidak Sehat,4.9,7.5,14.97
+2026-10-13,Bandung,-6.9175,107.6191,Aktual,113.23,,,Tidak Sehat,0.0,9.6,14.97
+2026-10-14,Bandung,-6.9175,107.6191,Aktual,92.02,,,Tidak Sehat,0.0,8.9,14.97
+2026-10-15,Bandung,-6.9175,107.6191,Aktual,108.34,,,Tidak Sehat,0.0,9.8,14.97
+2026-10-16,Bandung,-6.9175,107.6191,Aktual,120.78,,,Tidak Sehat,0.0,12.9,14.97
+2026-10-17,Bandung,-6.9175,107.6191,Aktual,101.0,,,Tidak Sehat,0.0,10.7,14.97
+2026-10-18,Bandung,-6.9175,107.6191,Aktual,78.23,,,Tidak Sehat,0.3,9.3,14.97
+2026-10-19,Bandung,-6.9175,107.6191,Aktual,91.59,,,Tidak Sehat,0.0,8.4,14.97
+2026-10-20,Bandung,-6.9175,107.6191,Aktual,103.23,,,Tidak Sehat,0.0,9.1,14.97
+2026-10-21,Bandung,-6.9175,107.6191,Aktual,89.12,,,Tidak Sehat,0.2,13.1,14.97
+2026-10-22,Bandung,-6.9175,107.6191,Aktual,81.88,,,Tidak Sehat,0.0,16.1,14.97
+2026-10-23,Bandung,-6.9175,107.6191,Aktual,80.81,,,Tidak Sehat,0.3,14.8,14.97
+2026-10-24,Bandung,-6.9175,107.6191,Aktual,86.22,,,Tidak Sehat,4.2,17.4,14.97
+2026-10-25,Bandung,-6.9175,107.6191,Aktual,90.47,,,Tidak Sehat,15.3,8.1,14.97
+2026-10-26,Bandung,-6.9175,107.6191,Aktual,101.38,,,Tidak Sehat,4.4,10.9,14.97
+2026-10-27,Bandung,-6.9175,107.6191,Aktual,119.81,,,Tidak Sehat,6.0,8.6,14.97
+2026-10-28,Bandung,-6.9175,107.6191,Aktual,102.7,,,Tidak Sehat,15.5,8.8,14.97
+2026-10-29,Bandung,-6.9175,107.6191,Aktual,78.09,,,Tidak Sehat,8.6,9.3,14.97
+2026-10-30,Bandung,-6.9175,107.6191,Aktual,76.62,,,Tidak Sehat,8.7,8.7,14.97
+2026-10-31,Bandung,-6.9175,107.6191,Aktual,49.71,,,Tidak Sehat (Kelompok Sensitif),1.5,12.4,14.97
+2026-11-01,Bandung,-6.9175,107.6191,Aktual,59.76,,,Tidak Sehat,2.3,9.8,14.97
+2026-11-02,Bandung,-6.9175,107.6191,Aktual,65.22,,,Tidak Sehat,4.7,9.6,14.97
+2026-11-03,Bandung,-6.9175,107.6191,Aktual,71.52,,,Tidak Sehat,0.6,11.9,14.97
+2026-11-04,Bandung,-6.9175,107.6191,Aktual,77.53,,,Tidak Sehat,0.6,12.0,14.97
+2026-11-05,Bandung,-6.9175,107.6191,Aktual,77.08,,,Tidak Sehat,0.1,11.9,14.97
+2026-11-06,Bandung,-6.9175,107.6191,Aktual,83.36,,,Tidak Sehat,0.3,12.1,14.97
+2026-11-07,Bandung,-6.9175,107.6191,Aktual,89.48,,,Tidak Sehat,0.6,6.5,14.97
+2026-11-08,Bandung,-6.9175,107.6191,Aktual,80.38,,,Tidak Sehat,0.1,11.2,14.97
+2026-11-09,Bandung,-6.9175,107.6191,Aktual,87.7,,,Tidak Sehat,1.6,8.1,14.97
+2026-11-10,Bandung,-6.9175,107.6191,Aktual,79.71,,,Tidak Sehat,5.1,7.9,14.97
+2026-11-11,Bandung,-6.9175,107.6191,Aktual,82.02,,,Tidak Sehat,0.2,4.5,14.97
+2026-11-12,Bandung,-6.9175,107.6191,Aktual,75.09,,,Tidak Sehat,3.7,7.0,14.97
+2026-11-13,Bandung,-6.9175,107.6191,Aktual,79.0,,,Tidak Sehat,3.1,10.1,14.97
+2026-11-14,Bandung,-6.9175,107.6191,Aktual,79.33,,,Tidak Sehat,6.1,10.3,14.97
+2026-11-15,Bandung,-6.9175,107.6191,Aktual,75.59,,,Tidak Sehat,1.8,10.3,14.97
+2026-11-16,Bandung,-6.9175,107.6191,Aktual,86.07,,,Tidak Sehat,9.0,7.6,14.97
+2026-11-17,Bandung,-6.9175,107.6191,Aktual,114.84,,,Tidak Sehat,3.0,6.2,14.97
+2026-11-18,Bandung,-6.9175,107.6191,Aktual,90.75,,,Tidak Sehat,18.4,9.2,14.97
+2026-11-19,Bandung,-6.9175,107.6191,Aktual,58.25,,,Tidak Sehat,13.0,9.4,14.97
+2026-11-20,Bandung,-6.9175,107.6191,Aktual,60.77,,,Tidak Sehat,16.5,8.9,14.97
+2026-11-21,Bandung,-6.9175,107.6191,Aktual,78.75,,,Tidak Sehat,7.4,8.3,14.97
+2026-11-22,Bandung,-6.9175,107.6191,Aktual,73.57,,,Tidak Sehat,4.1,8.8,14.97
+2026-11-23,Bandung,-6.9175,107.6191,Aktual,63.54,,,Tidak Sehat,2.6,7.8,14.97
+2026-11-24,Bandung,-6.9175,107.6191,Aktual,59.85,,,Tidak Sehat,20.5,9.1,14.97
+2026-11-25,Bandung,-6.9175,107.6191,Aktual,70.94,,,Tidak Sehat,8.9,8.3,14.97
+2026-11-26,Bandung,-6.9175,107.6191,Aktual,50.11,,,Tidak Sehat (Kelompok Sensitif),21.7,8.3,14.97
+2026-11-27,Bandung,-6.9175,107.6191,Aktual,59.78,,,Tidak Sehat,4.5,7.2,14.97
+2026-11-28,Bandung,-6.9175,107.6191,Aktual,70.92,,,Tidak Sehat,7.5,10.5,14.97
+2026-11-29,Bandung,-6.9175,107.6191,Aktual,53.05,,,Tidak Sehat (Kelompok Sensitif),9.6,6.7,14.97
+2026-11-30,Bandung,-6.9175,107.6191,Aktual,67.62,,,Tidak Sehat,4.2,7.5,14.97
+2026-12-01,Bandung,-6.9175,107.6191,Prediksi,75.7,55.66,95.74,Tidak Sehat,5.3,7.97,14.97
+2026-12-02,Bandung,-6.9175,107.6191,Prediksi,74.54,51.02,98.06,Tidak Sehat,7.1,9.0,14.97
+2026-12-03,Bandung,-6.9175,107.6191,Prediksi,70.02,45.09,94.94,Tidak Sehat,15.63,10.07,14.97
+2026-12-04,Bandung,-6.9175,107.6191,Prediksi,73.22,47.69,98.75,Tidak Sehat,16.97,9.33,14.97
+2026-12-05,Bandung,-6.9175,107.6191,Prediksi,73.66,47.86,99.46,Tidak Sehat,15.6,9.13,14.97
+2026-12-06,Bandung,-6.9175,107.6191,Prediksi,70.94,45.03,96.86,Tidak Sehat,7.43,10.13,14.97
+2026-12-07,Bandung,-6.9175,107.6191,Prediksi,73.41,47.44,99.38,Tidak Sehat,5.57,9.2,14.97
+2026-12-08,Bandung,-6.9175,107.6191,Prediksi,78.23,52.15,104.31,Tidak Sehat,3.93,10.43,14.97
+2026-12-09,Bandung,-6.9175,107.6191,Prediksi,76.19,50.06,102.32,Tidak Sehat,1.6,9.97,14.97
+2026-12-10,Bandung,-6.9175,107.6191,Prediksi,70.16,44.02,96.31,Tidak Sehat,16.87,11.43,14.97
+2026-12-11,Bandung,-6.9175,107.6191,Prediksi,73.59,47.43,99.75,Tidak Sehat,4.53,12.97,14.97
+2026-12-12,Bandung,-6.9175,107.6191,Prediksi,73.06,46.9,99.23,Tidak Sehat,0.5,13.83,14.97
+2026-12-13,Bandung,-6.9175,107.6191,Prediksi,69.47,43.31,95.63,Tidak Sehat,1.93,13.93,14.97
+2026-12-14,Bandung,-6.9175,107.6191,Prediksi,69.22,43.06,95.38,Tidak Sehat,7.7,13.6,14.97
+2026-12-15,Bandung,-6.9175,107.6191,Prediksi,76.08,49.87,102.28,Tidak Sehat,2.9,13.63,14.97
+2026-12-16,Bandung,-6.9175,107.6191,Prediksi,73.58,47.37,99.8,Tidak Sehat,4.53,12.93,14.97
+2026-12-17,Bandung,-6.9175,107.6191,Prediksi,70.92,44.69,97.15,Tidak Sehat,5.0,10.87,14.97
+2026-12-18,Bandung,-6.9175,107.6191,Prediksi,71.62,45.39,97.85,Tidak Sehat,2.87,14.03,14.97
+2026-12-19,Bandung,-6.9175,107.6191,Prediksi,69.92,43.69,96.15,Tidak Sehat,1.23,15.73,14.97
+2026-12-20,Bandung,-6.9175,107.6191,Prediksi,67.24,41.01,93.47,Tidak Sehat,5.87,13.3,14.97
+2026-12-21,Bandung,-6.9175,107.6191,Prediksi,68.67,42.43,94.9,Tidak Sehat,1.9,13.87,14.97
+2026-12-22,Bandung,-6.9175,107.6191,Prediksi,74.12,47.86,100.39,Tidak Sehat,2.43,12.5,14.97
+2026-12-23,Bandung,-6.9175,107.6191,Prediksi,72.67,46.38,98.95,Tidak Sehat,3.87,9.87,14.97
+2026-12-24,Bandung,-6.9175,107.6191,Prediksi,68.6,42.31,94.89,Tidak Sehat,5.07,11.2,14.97
+2026-12-25,Bandung,-6.9175,107.6191,Prediksi,68.52,42.23,94.81,Tidak Sehat,15.73,12.9,14.97
+2026-12-26,Bandung,-6.9175,107.6191,Prediksi,67.87,41.58,94.16,Tidak Sehat,7.23,14.13,14.97
+2026-12-27,Bandung,-6.9175,107.6191,Prediksi,67.32,41.03,93.61,Tidak Sehat,4.23,9.93,14.97
+2026-12-28,Bandung,-6.9175,107.6191,Prediksi,67.43,41.14,93.72,Tidak Sehat,1.9,13.13,14.97
+2026-12-29,Bandung,-6.9175,107.6191,Prediksi,72.88,46.55,99.2,Tidak Sehat,6.07,12.07,14.97
+2026-12-30,Bandung,-6.9175,107.6191,Prediksi,68.18,41.84,94.53,Tidak Sehat,8.93,12.97,14.97
+2026-06-04,Jakarta,-6.2088,106.8456,Aktual,100.45,,,Tidak Sehat,1.2,6.9,18.18
+2026-06-05,Jakarta,-6.2088,106.8456,Aktual,79.52,,,Tidak Sehat,0.1,14.0,18.18
+2026-06-06,Jakarta,-6.2088,106.8456,Aktual,69.78,,,Tidak Sehat,0.0,12.4,18.18
+2026-06-07,Jakarta,-6.2088,106.8456,Aktual,83.7,,,Tidak Sehat,0.0,9.7,18.18
+2026-06-08,Jakarta,-6.2088,106.8456,Aktual,84.83,,,Tidak Sehat,0.0,11.5,18.18
+2026-06-09,Jakarta,-6.2088,106.8456,Aktual,104.67,,,Tidak Sehat,0.0,11.8,18.18
+2026-06-10,Jakarta,-6.2088,106.8456,Aktual,94.92,,,Tidak Sehat,1.3,10.6,18.18
+2026-06-11,Jakarta,-6.2088,106.8456,Aktual,103.87,,,Tidak Sehat,1.0,11.7,18.18
+2026-06-12,Jakarta,-6.2088,106.8456,Aktual,99.69,,,Tidak Sehat,1.5,11.2,18.18
+2026-06-13,Jakarta,-6.2088,106.8456,Aktual,85.62,,,Tidak Sehat,0.2,14.2,18.18
+2026-06-14,Jakarta,-6.2088,106.8456,Aktual,77.48,,,Tidak Sehat,8.8,18.0,18.18
+2026-06-15,Jakarta,-6.2088,106.8456,Aktual,69.95,,,Tidak Sehat,7.4,8.6,18.18
+2026-06-16,Jakarta,-6.2088,106.8456,Aktual,65.79,,,Tidak Sehat,1.0,12.0,18.18
+2026-06-17,Jakarta,-6.2088,106.8456,Aktual,92.57,,,Tidak Sehat,0.1,11.0,18.18
+2026-06-18,Jakarta,-6.2088,106.8456,Aktual,86.59,,,Tidak Sehat,0.0,12.0,18.18
+2026-06-19,Jakarta,-6.2088,106.8456,Aktual,83.39,,,Tidak Sehat,0.0,13.1,18.18
+2026-06-20,Jakarta,-6.2088,106.8456,Aktual,88.22,,,Tidak Sehat,7.8,11.3,18.18
+2026-06-21,Jakarta,-6.2088,106.8456,Aktual,81.23,,,Tidak Sehat,9.3,9.9,18.18
+2026-06-22,Jakarta,-6.2088,106.8456,Aktual,89.71,,,Tidak Sehat,10.7,8.0,18.18
+2026-06-23,Jakarta,-6.2088,106.8456,Aktual,102.24,,,Tidak Sehat,9.0,9.4,18.18
+2026-06-24,Jakarta,-6.2088,106.8456,Aktual,102.91,,,Tidak Sehat,2.2,9.8,18.18
+2026-06-25,Jakarta,-6.2088,106.8456,Aktual,84.6,,,Tidak Sehat,1.6,7.9,18.18
+2026-06-26,Jakarta,-6.2088,106.8456,Aktual,105.05,,,Tidak Sehat,1.2,8.9,18.18
+2026-06-27,Jakarta,-6.2088,106.8456,Aktual,89.17,,,Tidak Sehat,1.3,7.9,18.18
+2026-06-28,Jakarta,-6.2088,106.8456,Aktual,92.38,,,Tidak Sehat,1.8,10.5,18.18
+2026-06-29,Jakarta,-6.2088,106.8456,Aktual,101.81,,,Tidak Sehat,0.3,11.2,18.18
+2026-06-30,Jakarta,-6.2088,106.8456,Aktual,104.06,,,Tidak Sehat,0.1,10.5,18.18
+2026-07-01,Jakarta,-6.2088,106.8456,Aktual,83.99,,,Tidak Sehat,0.0,13.6,18.18
+2026-07-02,Jakarta,-6.2088,106.8456,Aktual,72.5,,,Tidak Sehat,1.9,11.9,18.18
+2026-07-03,Jakarta,-6.2088,106.8456,Aktual,92.58,,,Tidak Sehat,0.4,11.8,18.18
+2026-07-04,Jakarta,-6.2088,106.8456,Aktual,75.97,,,Tidak Sehat,0.2,13.5,18.18
+2026-07-05,Jakarta,-6.2088,106.8456,Aktual,60.85,,,Tidak Sehat,0.2,11.9,18.18
+2026-07-06,Jakarta,-6.2088,106.8456,Aktual,72.75,,,Tidak Sehat,2.5,10.6,18.18
+2026-07-07,Jakarta,-6.2088,106.8456,Aktual,107.19,,,Tidak Sehat,1.2,12.9,18.18
+2026-07-08,Jakarta,-6.2088,106.8456,Aktual,97.03,,,Tidak Sehat,0.3,12.1,18.18
+2026-07-09,Jakarta,-6.2088,106.8456,Aktual,66.11,,,Tidak Sehat,0.2,15.1,18.18
+2026-07-10,Jakarta,-6.2088,106.8456,Aktual,71.33,,,Tidak Sehat,0.0,12.3,18.18
+2026-07-11,Jakarta,-6.2088,106.8456,Aktual,91.76,,,Tidak Sehat,0.1,12.1,18.18
+2026-07-12,Jakarta,-6.2088,106.8456,Aktual,83.69,,,Tidak Sehat,0.0,13.2,18.18
+2026-07-13,Jakarta,-6.2088,106.8456,Aktual,73.61,,,Tidak Sehat,0.0,14.0,18.18
+2026-07-14,Jakarta,-6.2088,106.8456,Aktual,64.8,,,Tidak Sehat,0.3,13.6,18.18
+2026-07-15,Jakarta,-6.2088,106.8456,Aktual,68.41,,,Tidak Sehat,0.2,13.2,18.18
+2026-07-16,Jakarta,-6.2088,106.8456,Aktual,73.85,,,Tidak Sehat,0.0,14.2,18.18
+2026-07-17,Jakarta,-6.2088,106.8456,Aktual,80.54,,,Tidak Sehat,1.3,13.6,18.18
+2026-07-18,Jakarta,-6.2088,106.8456,Aktual,108.78,,,Tidak Sehat,2.1,10.3,18.18
+2026-07-19,Jakarta,-6.2088,106.8456,Aktual,97.1,,,Tidak Sehat,1.3,8.7,18.18
+2026-07-20,Jakarta,-6.2088,106.8456,Aktual,95.5,,,Tidak Sehat,0.5,12.8,18.18
+2026-07-21,Jakarta,-6.2088,106.8456,Aktual,84.73,,,Tidak Sehat,2.1,11.9,18.18
+2026-07-22,Jakarta,-6.2088,106.8456,Aktual,63.91,,,Tidak Sehat,0.2,13.4,18.18
+2026-07-23,Jakarta,-6.2088,106.8456,Aktual,56.87,,,Tidak Sehat,1.3,14.9,18.18
+2026-07-24,Jakarta,-6.2088,106.8456,Aktual,69.75,,,Tidak Sehat,0.0,11.7,18.18
+2026-07-25,Jakarta,-6.2088,106.8456,Aktual,54.17,,,Tidak Sehat (Kelompok Sensitif),0.0,15.5,18.18
+2026-07-26,Jakarta,-6.2088,106.8456,Aktual,61.48,,,Tidak Sehat,0.0,14.8,18.18
+2026-07-27,Jakarta,-6.2088,106.8456,Aktual,59.62,,,Tidak Sehat,0.0,17.0,18.18
+2026-07-28,Jakarta,-6.2088,106.8456,Aktual,52.38,,,Tidak Sehat (Kelompok Sensitif),0.0,15.5,18.18
+2026-07-29,Jakarta,-6.2088,106.8456,Aktual,68.53,,,Tidak Sehat,0.7,11.4,18.18
+2026-07-30,Jakarta,-6.2088,106.8456,Aktual,81.36,,,Tidak Sehat,2.1,11.0,18.18
+2026-07-31,Jakarta,-6.2088,106.8456,Aktual,89.97,,,Tidak Sehat,3.0,12.0,18.18
+2026-08-01,Jakarta,-6.2088,106.8456,Aktual,85.7,,,Tidak Sehat,0.4,12.0,18.18
+2026-08-02,Jakarta,-6.2088,106.8456,Aktual,79.25,,,Tidak Sehat,0.1,12.5,18.18
+2026-08-03,Jakarta,-6.2088,106.8456,Aktual,64.7,,,Tidak Sehat,4.3,11.8,18.18
+2026-08-04,Jakarta,-6.2088,106.8456,Aktual,83.65,,,Tidak Sehat,3.4,12.9,18.18
+2026-08-05,Jakarta,-6.2088,106.8456,Aktual,81.98,,,Tidak Sehat,1.9,11.0,18.18
+2026-08-06,Jakarta,-6.2088,106.8456,Aktual,84.0,,,Tidak Sehat,0.0,13.8,18.18
+2026-08-07,Jakarta,-6.2088,106.8456,Aktual,77.92,,,Tidak Sehat,0.8,15.1,18.18
+2026-08-08,Jakarta,-6.2088,106.8456,Aktual,100.92,,,Tidak Sehat,0.3,12.6,18.18
+2026-08-09,Jakarta,-6.2088,106.8456,Aktual,83.92,,,Tidak Sehat,0.0,12.1,18.18
+2026-08-10,Jakarta,-6.2088,106.8456,Aktual,98.44,,,Tidak Sehat,0.0,12.7,18.18
+2026-08-11,Jakarta,-6.2088,106.8456,Aktual,93.83,,,Tidak Sehat,0.0,13.6,18.18
+2026-08-12,Jakarta,-6.2088,106.8456,Aktual,76.58,,,Tidak Sehat,0.3,14.6,18.18
+2026-08-13,Jakarta,-6.2088,106.8456,Aktual,92.06,,,Tidak Sehat,0.0,12.5,18.18
+2026-08-14,Jakarta,-6.2088,106.8456,Aktual,99.83,,,Tidak Sehat,0.4,13.7,18.18
+2026-08-15,Jakarta,-6.2088,106.8456,Aktual,111.31,,,Tidak Sehat,3.5,12.1,18.18
+2026-08-16,Jakarta,-6.2088,106.8456,Aktual,97.47,,,Tidak Sehat,0.9,9.4,18.18
+2026-08-17,Jakarta,-6.2088,106.8456,Aktual,93.11,,,Tidak Sehat,1.8,10.6,18.18
+2026-08-18,Jakarta,-6.2088,106.8456,Aktual,71.19,,,Tidak Sehat,0.0,14.6,18.18
+2026-08-19,Jakarta,-6.2088,106.8456,Aktual,93.92,,,Tidak Sehat,7.4,8.5,18.18
+2026-08-20,Jakarta,-6.2088,106.8456,Aktual,109.25,,,Tidak Sehat,0.9,10.5,18.18
+2026-08-21,Jakarta,-6.2088,106.8456,Aktual,90.17,,,Tidak Sehat,0.0,14.5,18.18
+2026-08-22,Jakarta,-6.2088,106.8456,Aktual,74.47,,,Tidak Sehat,0.3,11.8,18.18
+2026-08-23,Jakarta,-6.2088,106.8456,Aktual,92.15,,,Tidak Sehat,1.4,12.1,18.18
+2026-08-24,Jakarta,-6.2088,106.8456,Aktual,89.94,,,Tidak Sehat,0.0,12.0,18.18
+2026-08-25,Jakarta,-6.2088,106.8456,Aktual,76.44,,,Tidak Sehat,0.2,14.8,18.18
+2026-08-26,Jakarta,-6.2088,106.8456,Aktual,66.49,,,Tidak Sehat,2.8,15.1,18.18
+2026-08-27,Jakarta,-6.2088,106.8456,Aktual,96.51,,,Tidak Sehat,1.6,10.8,18.18
+2026-08-28,Jakarta,-6.2088,106.8456,Aktual,104.63,,,Tidak Sehat,0.2,11.8,18.18
+2026-08-29,Jakarta,-6.2088,106.8456,Aktual,90.36,,,Tidak Sehat,0.0,14.9,18.18
+2026-08-30,Jakarta,-6.2088,106.8456,Aktual,73.07,,,Tidak Sehat,1.2,14.5,18.18
+2026-08-31,Jakarta,-6.2088,106.8456,Aktual,72.18,,,Tidak Sehat,0.7,13.1,18.18
+2026-09-01,Jakarta,-6.2088,106.8456,Aktual,92.63,,,Tidak Sehat,1.0,12.5,18.18
+2026-09-02,Jakarta,-6.2088,106.8456,Aktual,63.8,,,Tidak Sehat,0.0,14.6,18.18
+2026-09-03,Jakarta,-6.2088,106.8456,Aktual,77.36,,,Tidak Sehat,0.0,15.7,18.18
+2026-09-04,Jakarta,-6.2088,106.8456,Aktual,100.48,,,Tidak Sehat,0.9,11.5,18.18
+2026-09-05,Jakarta,-6.2088,106.8456,Aktual,93.08,,,Tidak Sehat,0.0,16.7,18.18
+2026-09-06,Jakarta,-6.2088,106.8456,Aktual,67.6,,,Tidak Sehat,0.0,16.0,18.18
+2026-09-07,Jakarta,-6.2088,106.8456,Aktual,63.92,,,Tidak Sehat,0.0,14.6,18.18
+2026-09-08,Jakarta,-6.2088,106.8456,Aktual,87.79,,,Tidak Sehat,2.4,14.2,18.18
+2026-09-09,Jakarta,-6.2088,106.8456,Aktual,98.27,,,Tidak Sehat,3.6,13.1,18.18
+2026-09-10,Jakarta,-6.2088,106.8456,Aktual,92.0,,,Tidak Sehat,1.0,11.6,18.18
+2026-09-11,Jakarta,-6.2088,106.8456,Aktual,107.76,,,Tidak Sehat,0.3,14.9,18.18
+2026-09-12,Jakarta,-6.2088,106.8456,Aktual,76.99,,,Tidak Sehat,0.1,15.0,18.18
+2026-09-13,Jakarta,-6.2088,106.8456,Aktual,73.53,,,Tidak Sehat,0.0,14.4,18.18
+2026-09-14,Jakarta,-6.2088,106.8456,Aktual,80.4,,,Tidak Sehat,0.0,18.2,18.18
+2026-09-15,Jakarta,-6.2088,106.8456,Aktual,88.58,,,Tidak Sehat,0.0,16.7,18.18
+2026-09-16,Jakarta,-6.2088,106.8456,Aktual,83.97,,,Tidak Sehat,0.6,13.6,18.18
+2026-09-17,Jakarta,-6.2088,106.8456,Aktual,88.49,,,Tidak Sehat,0.9,13.7,18.18
+2026-09-18,Jakarta,-6.2088,106.8456,Aktual,98.73,,,Tidak Sehat,2.9,14.5,18.18
+2026-09-19,Jakarta,-6.2088,106.8456,Aktual,79.69,,,Tidak Sehat,10.5,12.1,18.18
+2026-09-20,Jakarta,-6.2088,106.8456,Aktual,95.05,,,Tidak Sehat,0.5,12.5,18.18
+2026-09-21,Jakarta,-6.2088,106.8456,Aktual,77.74,,,Tidak Sehat,22.7,11.7,18.18
+2026-09-22,Jakarta,-6.2088,106.8456,Aktual,99.71,,,Tidak Sehat,1.4,11.8,18.18
+2026-09-23,Jakarta,-6.2088,106.8456,Aktual,110.66,,,Tidak Sehat,0.4,13.7,18.18
+2026-09-24,Jakarta,-6.2088,106.8456,Aktual,97.66,,,Tidak Sehat,2.0,11.8,18.18
+2026-09-25,Jakarta,-6.2088,106.8456,Aktual,88.68,,,Tidak Sehat,0.3,12.9,18.18
+2026-09-26,Jakarta,-6.2088,106.8456,Aktual,109.88,,,Tidak Sehat,3.5,11.8,18.18
+2026-09-27,Jakarta,-6.2088,106.8456,Aktual,102.53,,,Tidak Sehat,11.8,10.2,18.18
+2026-09-28,Jakarta,-6.2088,106.8456,Aktual,102.68,,,Tidak Sehat,4.4,14.2,18.18
+2026-09-29,Jakarta,-6.2088,106.8456,Aktual,109.78,,,Tidak Sehat,3.6,13.6,18.18
+2026-09-30,Jakarta,-6.2088,106.8456,Aktual,90.42,,,Tidak Sehat,2.7,10.7,18.18
+2026-10-01,Jakarta,-6.2088,106.8456,Aktual,88.82,,,Tidak Sehat,9.2,9.1,18.18
+2026-10-02,Jakarta,-6.2088,106.8456,Aktual,92.97,,,Tidak Sehat,11.4,14.6,18.18
+2026-10-03,Jakarta,-6.2088,106.8456,Aktual,75.88,,,Tidak Sehat,0.4,13.5,18.18
+2026-10-04,Jakarta,-6.2088,106.8456,Aktual,98.43,,,Tidak Sehat,3.3,13.3,18.18
+2026-10-05,Jakarta,-6.2088,106.8456,Aktual,105.65,,,Tidak Sehat,7.5,11.4,18.18
+2026-10-06,Jakarta,-6.2088,106.8456,Aktual,101.38,,,Tidak Sehat,0.8,13.7,18.18
+2026-10-07,Jakarta,-6.2088,106.8456,Aktual,98.22,,,Tidak Sehat,1.7,11.1,18.18
+2026-10-08,Jakarta,-6.2088,106.8456,Aktual,111.25,,,Tidak Sehat,1.2,11.9,18.18
+2026-10-09,Jakarta,-6.2088,106.8456,Aktual,121.1,,,Tidak Sehat,0.4,12.4,18.18
+2026-10-10,Jakarta,-6.2088,106.8456,Aktual,93.13,,,Tidak Sehat,0.6,13.3,18.18
+2026-10-11,Jakarta,-6.2088,106.8456,Aktual,110.83,,,Tidak Sehat,4.4,14.9,18.18
+2026-10-12,Jakarta,-6.2088,106.8456,Aktual,116.15,,,Tidak Sehat,1.6,13.0,18.18
+2026-10-13,Jakarta,-6.2088,106.8456,Aktual,137.69,,,Tidak Sehat,3.3,11.8,18.18
+2026-10-14,Jakarta,-6.2088,106.8456,Aktual,110.78,,,Tidak Sehat,0.1,15.0,18.18
+2026-10-15,Jakarta,-6.2088,106.8456,Aktual,123.35,,,Tidak Sehat,0.3,14.6,18.18
+2026-10-16,Jakarta,-6.2088,106.8456,Aktual,133.96,,,Tidak Sehat,1.0,15.4,18.18
+2026-10-17,Jakarta,-6.2088,106.8456,Aktual,114.65,,,Tidak Sehat,0.2,14.5,18.18
+2026-10-18,Jakarta,-6.2088,106.8456,Aktual,105.95,,,Tidak Sehat,3.7,13.7,18.18
+2026-10-19,Jakarta,-6.2088,106.8456,Aktual,102.23,,,Tidak Sehat,0.6,12.3,18.18
+2026-10-20,Jakarta,-6.2088,106.8456,Aktual,113.83,,,Tidak Sehat,0.3,12.1,18.18
+2026-10-21,Jakarta,-6.2088,106.8456,Aktual,112.87,,,Tidak Sehat,2.6,14.4,18.18
+2026-10-22,Jakarta,-6.2088,106.8456,Aktual,111.59,,,Tidak Sehat,4.3,14.4,18.18
+2026-10-23,Jakarta,-6.2088,106.8456,Aktual,102.12,,,Tidak Sehat,3.4,13.4,18.18
+2026-10-24,Jakarta,-6.2088,106.8456,Aktual,99.46,,,Tidak Sehat,5.0,12.6,18.18
+2026-10-25,Jakarta,-6.2088,106.8456,Aktual,89.01,,,Tidak Sehat,5.5,11.3,18.18
+2026-10-26,Jakarta,-6.2088,106.8456,Aktual,95.81,,,Tidak Sehat,0.5,11.7,18.18
+2026-10-27,Jakarta,-6.2088,106.8456,Aktual,109.55,,,Tidak Sehat,3.5,11.7,18.18
+2026-10-28,Jakarta,-6.2088,106.8456,Aktual,115.0,,,Tidak Sehat,31.2,10.6,18.18
+2026-10-29,Jakarta,-6.2088,106.8456,Aktual,110.22,,,Tidak Sehat,6.9,13.1,18.18
+2026-10-30,Jakarta,-6.2088,106.8456,Aktual,96.56,,,Tidak Sehat,9.6,9.0,18.18
+2026-10-31,Jakarta,-6.2088,106.8456,Aktual,64.31,,,Tidak Sehat,3.1,12.3,18.18
+2026-11-01,Jakarta,-6.2088,106.8456,Aktual,82.21,,,Tidak Sehat,4.4,11.1,18.18
+2026-11-02,Jakarta,-6.2088,106.8456,Aktual,73.71,,,Tidak Sehat,2.7,12.4,18.18
+2026-11-03,Jakarta,-6.2088,106.8456,Aktual,100.81,,,Tidak Sehat,1.2,15.5,18.18
+2026-11-04,Jakarta,-6.2088,106.8456,Aktual,86.15,,,Tidak Sehat,1.8,11.7,18.18
+2026-11-05,Jakarta,-6.2088,106.8456,Aktual,73.41,,,Tidak Sehat,2.8,13.6,18.18
+2026-11-06,Jakarta,-6.2088,106.8456,Aktual,88.25,,,Tidak Sehat,7.5,11.8,18.18
+2026-11-07,Jakarta,-6.2088,106.8456,Aktual,87.98,,,Tidak Sehat,4.7,13.7,18.18
+2026-11-08,Jakarta,-6.2088,106.8456,Aktual,98.88,,,Tidak Sehat,4.1,12.3,18.18
+2026-11-09,Jakarta,-6.2088,106.8456,Aktual,96.07,,,Tidak Sehat,1.6,10.8,18.18
+2026-11-10,Jakarta,-6.2088,106.8456,Aktual,96.9,,,Tidak Sehat,8.5,8.7,18.18
+2026-11-11,Jakarta,-6.2088,106.8456,Aktual,79.67,,,Tidak Sehat,1.2,12.0,18.18
+2026-11-12,Jakarta,-6.2088,106.8456,Aktual,91.45,,,Tidak Sehat,5.3,12.6,18.18
+2026-11-13,Jakarta,-6.2088,106.8456,Aktual,98.83,,,Tidak Sehat,1.6,10.6,18.18
+2026-11-14,Jakarta,-6.2088,106.8456,Aktual,87.84,,,Tidak Sehat,6.9,8.2,18.18
+2026-11-15,Jakarta,-6.2088,106.8456,Aktual,85.3,,,Tidak Sehat,8.5,10.2,18.18
+2026-11-16,Jakarta,-6.2088,106.8456,Aktual,90.29,,,Tidak Sehat,8.4,10.0,18.18
+2026-11-17,Jakarta,-6.2088,106.8456,Aktual,110.89,,,Tidak Sehat,2.5,11.0,18.18
+2026-11-18,Jakarta,-6.2088,106.8456,Aktual,103.03,,,Tidak Sehat,10.3,9.9,18.18
+2026-11-19,Jakarta,-6.2088,106.8456,Aktual,60.85,,,Tidak Sehat,7.2,8.2,18.18
+2026-11-20,Jakarta,-6.2088,106.8456,Aktual,76.4,,,Tidak Sehat,13.0,7.1,18.18
+2026-11-21,Jakarta,-6.2088,106.8456,Aktual,80.34,,,Tidak Sehat,8.5,9.5,18.18
+2026-11-22,Jakarta,-6.2088,106.8456,Aktual,85.46,,,Tidak Sehat,3.2,11.0,18.18
+2026-11-23,Jakarta,-6.2088,106.8456,Aktual,69.62,,,Tidak Sehat,5.4,10.0,18.18
+2026-11-24,Jakarta,-6.2088,106.8456,Aktual,66.47,,,Tidak Sehat,18.1,9.3,18.18
+2026-11-25,Jakarta,-6.2088,106.8456,Aktual,77.93,,,Tidak Sehat,4.3,10.2,18.18
+2026-11-26,Jakarta,-6.2088,106.8456,Aktual,81.02,,,Tidak Sehat,9.6,10.1,18.18
+2026-11-27,Jakarta,-6.2088,106.8456,Aktual,93.9,,,Tidak Sehat,11.7,8.7,18.18
+2026-11-28,Jakarta,-6.2088,106.8456,Aktual,87.48,,,Tidak Sehat,9.5,8.5,18.18
+2026-11-29,Jakarta,-6.2088,106.8456,Aktual,54.03,,,Tidak Sehat (Kelompok Sensitif),8.0,7.7,18.18
+2026-11-30,Jakarta,-6.2088,106.8456,Aktual,79.7,,,Tidak Sehat,5.1,7.8,18.18
+2026-12-01,Jakarta,-6.2088,106.8456,Prediksi,82.71,55.34,110.09,Tidak Sehat,10.9,9.7,18.18
+2026-12-02,Jakarta,-6.2088,106.8456,Prediksi,76.15,42.02,110.28,Tidak Sehat,6.97,12.5,18.18
+2026-12-03,Jakarta,-6.2088,106.8456,Prediksi,72.08,35.41,108.76,Tidak Sehat,13.8,12.6,18.18
+2026-12-04,Jakarta,-6.2088,106.8456,Prediksi,77.59,39.86,115.32,Tidak Sehat,15.53,10.03,18.18
+2026-12-05,Jakarta,-6.2088,106.8456,Prediksi,71.16,32.98,109.33,Tidak Sehat,6.7,10.83,18.18
+2026-12-06,Jakarta,-6.2088,106.8456,Prediksi,69.82,31.45,108.19,Tidak Sehat,5.2,10.2,18.18
+2026-12-07,Jakarta,-6.2088,106.8456,Prediksi,69.59,31.13,108.04,Tidak Sehat,7.4,9.1,18.18
+2026-12-08,Jakarta,-6.2088,106.8456,Prediksi,71.93,33.34,110.52,Tidak Sehat,12.17,12.67,18.18
+2026-12-09,Jakarta,-6.2088,106.8456,Prediksi,71.18,32.52,109.84,Tidak Sehat,9.57,9.73,18.18
+2026-12-10,Jakarta,-6.2088,106.8456,Prediksi,67.45,28.76,106.14,Tidak Sehat,3.8,11.6,18.18
+2026-12-11,Jakarta,-6.2088,106.8456,Prediksi,70.05,31.35,108.75,Tidak Sehat,4.2,11.93,18.18
+2026-12-12,Jakarta,-6.2088,106.8456,Prediksi,63.09,24.38,101.79,Tidak Sehat,1.83,12.23,18.18
+2026-12-13,Jakarta,-6.2088,106.8456,Prediksi,58.92,20.22,97.63,Tidak Sehat,1.3,13.87,18.18
+2026-12-14,Jakarta,-6.2088,106.8456,Prediksi,58.63,19.92,97.34,Tidak Sehat,4.67,14.13,18.18
+2026-12-15,Jakarta,-6.2088,106.8456,Prediksi,62.82,24.07,101.57,Tidak Sehat,8.23,16.6,18.18
+2026-12-16,Jakarta,-6.2088,106.8456,Prediksi,59.51,20.74,98.28,Tidak Sehat,5.97,16.33,18.18
+2026-12-17,Jakarta,-6.2088,106.8456,Prediksi,57.76,18.98,96.54,Tidak Sehat,4.43,15.3,18.18
+2026-12-18,Jakarta,-6.2088,106.8456,Prediksi,59.21,20.43,98.0,Tidak Sehat,5.07,17.63,18.18
+2026-12-19,Jakarta,-6.2088,106.8456,Prediksi,53.92,15.13,92.71,Tidak Sehat (Kelompok Sensitif),12.93,15.67,18.18
+2026-12-20,Jakarta,-6.2088,106.8456,Prediksi,53.7,14.91,92.48,Tidak Sehat (Kelompok Sensitif),4.83,14.47,18.18
+2026-12-21,Jakarta,-6.2088,106.8456,Prediksi,53.48,14.69,92.27,Tidak Sehat (Kelompok Sensitif),10.3,13.9,18.18
+2026-12-22,Jakarta,-6.2088,106.8456,Prediksi,62.92,24.09,101.74,Tidak Sehat,3.67,12.33,18.18
+2026-12-23,Jakarta,-6.2088,106.8456,Prediksi,60.26,21.41,99.1,Tidak Sehat,5.07,11.13,18.18
+2026-12-24,Jakarta,-6.2088,106.8456,Prediksi,56.55,17.69,95.4,Tidak Sehat,15.27,11.07,18.18
+2026-12-25,Jakarta,-6.2088,106.8456,Prediksi,60.66,21.8,99.52,Tidak Sehat,10.53,10.8,18.18
+2026-12-26,Jakarta,-6.2088,106.8456,Prediksi,54.64,15.78,93.5,Tidak Sehat (Kelompok Sensitif),7.93,12.17,18.18
+2026-12-27,Jakarta,-6.2088,106.8456,Prediksi,51.7,12.84,90.56,Tidak Sehat (Kelompok Sensitif),5.37,12.33,18.18
+2026-12-28,Jakarta,-6.2088,106.8456,Prediksi,49.69,10.83,88.55,Tidak Sehat (Kelompok Sensitif),9.57,13.17,18.18
+2026-12-29,Jakarta,-6.2088,106.8456,Prediksi,60.63,21.74,99.53,Tidak Sehat,3.87,10.7,18.18
+2026-12-30,Jakarta,-6.2088,106.8456,Prediksi,52.43,13.52,91.35,Tidak Sehat (Kelompok Sensitif),16.7,13.7,18.18
+2026-06-04,Semarang,-6.9667,110.4167,Aktual,42.73,,,Tidak Sehat (Kelompok Sensitif),0.2,16.3,16.84
+2026-06-05,Semarang,-6.9667,110.4167,Aktual,25.95,,,Sedang,0.0,18.5,16.84
+2026-06-06,Semarang,-6.9667,110.4167,Aktual,26.64,,,Sedang,0.4,16.9,16.84
+2026-06-07,Semarang,-6.9667,110.4167,Aktual,27.45,,,Sedang,0.0,17.7,16.84
+2026-06-08,Semarang,-6.9667,110.4167,Aktual,32.44,,,Sedang,0.0,12.3,16.84
+2026-06-09,Semarang,-6.9667,110.4167,Aktual,39.15,,,Tidak Sehat (Kelompok Sensitif),0.0,13.9,16.84
+2026-06-10,Semarang,-6.9667,110.4167,Aktual,39.0,,,Tidak Sehat (Kelompok Sensitif),0.0,9.7,16.84
+2026-06-11,Semarang,-6.9667,110.4167,Aktual,40.69,,,Tidak Sehat (Kelompok Sensitif),0.0,12.0,16.84
+2026-06-12,Semarang,-6.9667,110.4167,Aktual,38.66,,,Tidak Sehat (Kelompok Sensitif),5.4,15.1,16.84
+2026-06-13,Semarang,-6.9667,110.4167,Aktual,30.06,,,Sedang,7.2,15.6,16.84
+2026-06-14,Semarang,-6.9667,110.4167,Aktual,30.57,,,Sedang,0.1,11.6,16.84
+2026-06-15,Semarang,-6.9667,110.4167,Aktual,32.92,,,Sedang,3.2,12.6,16.84
+2026-06-16,Semarang,-6.9667,110.4167,Aktual,31.41,,,Sedang,0.0,14.5,16.84
+2026-06-17,Semarang,-6.9667,110.4167,Aktual,33.85,,,Sedang,0.0,13.5,16.84
+2026-06-18,Semarang,-6.9667,110.4167,Aktual,37.61,,,Tidak Sehat (Kelompok Sensitif),0.2,11.4,16.84
+2026-06-19,Semarang,-6.9667,110.4167,Aktual,42.44,,,Tidak Sehat (Kelompok Sensitif),0.4,14.1,16.84
+2026-06-20,Semarang,-6.9667,110.4167,Aktual,35.98,,,Tidak Sehat (Kelompok Sensitif),1.1,13.9,16.84
+2026-06-21,Semarang,-6.9667,110.4167,Aktual,32.65,,,Sedang,2.2,13.5,16.84
+2026-06-22,Semarang,-6.9667,110.4167,Aktual,33.76,,,Sedang,2.4,13.4,16.84
+2026-06-23,Semarang,-6.9667,110.4167,Aktual,30.58,,,Sedang,8.4,15.9,16.84
+2026-06-24,Semarang,-6.9667,110.4167,Aktual,30.77,,,Sedang,4.0,15.9,16.84
+2026-06-25,Semarang,-6.9667,110.4167,Aktual,55.8,,,Tidak Sehat,0.8,12.9,16.84
+2026-06-26,Semarang,-6.9667,110.4167,Aktual,40.42,,,Tidak Sehat (Kelompok Sensitif),0.0,12.1,16.84
+2026-06-27,Semarang,-6.9667,110.4167,Aktual,35.2,,,Tidak Sehat (Kelompok Sensitif),0.2,15.3,16.84
+2026-06-28,Semarang,-6.9667,110.4167,Aktual,23.12,,,Sedang,0.0,15.6,16.84
+2026-06-29,Semarang,-6.9667,110.4167,Aktual,30.65,,,Sedang,0.0,15.3,16.84
+2026-06-30,Semarang,-6.9667,110.4167,Aktual,26.63,,,Sedang,0.0,10.5,16.84
+2026-07-01,Semarang,-6.9667,110.4167,Aktual,28.13,,,Sedang,0.0,10.7,16.84
+2026-07-02,Semarang,-6.9667,110.4167,Aktual,29.25,,,Sedang,0.1,13.0,16.84
+2026-07-03,Semarang,-6.9667,110.4167,Aktual,33.53,,,Sedang,0.2,12.8,16.84
+2026-07-04,Semarang,-6.9667,110.4167,Aktual,30.28,,,Sedang,0.0,16.9,16.84
+2026-07-05,Semarang,-6.9667,110.4167,Aktual,18.82,,,Sedang,0.0,17.1,16.84
+2026-07-06,Semarang,-6.9667,110.4167,Aktual,30.35,,,Sedang,0.0,16.5,16.84
+2026-07-07,Semarang,-6.9667,110.4167,Aktual,25.23,,,Sedang,0.1,19.6,16.84
+2026-07-08,Semarang,-6.9667,110.4167,Aktual,20.75,,,Sedang,0.0,20.1,16.84
+2026-07-09,Semarang,-6.9667,110.4167,Aktual,28.22,,,Sedang,0.0,14.3,16.84
+2026-07-10,Semarang,-6.9667,110.4167,Aktual,33.57,,,Sedang,0.0,14.1,16.84
+2026-07-11,Semarang,-6.9667,110.4167,Aktual,36.43,,,Tidak Sehat (Kelompok Sensitif),0.0,14.1,16.84
+2026-07-12,Semarang,-6.9667,110.4167,Aktual,41.17,,,Tidak Sehat (Kelompok Sensitif),0.0,15.0,16.84
+2026-07-13,Semarang,-6.9667,110.4167,Aktual,31.8,,,Sedang,0.0,15.0,16.84
+2026-07-14,Semarang,-6.9667,110.4167,Aktual,33.59,,,Sedang,0.0,17.2,16.84
+2026-07-15,Semarang,-6.9667,110.4167,Aktual,23.76,,,Sedang,0.0,18.5,16.84
+2026-07-16,Semarang,-6.9667,110.4167,Aktual,30.02,,,Sedang,0.0,16.4,16.84
+2026-07-17,Semarang,-6.9667,110.4167,Aktual,35.71,,,Tidak Sehat (Kelompok Sensitif),0.0,16.3,16.84
+2026-07-18,Semarang,-6.9667,110.4167,Aktual,33.82,,,Sedang,0.0,18.1,16.84
+2026-07-19,Semarang,-6.9667,110.4167,Aktual,38.43,,,Tidak Sehat (Kelompok Sensitif),0.0,11.3,16.84
+2026-07-20,Semarang,-6.9667,110.4167,Aktual,31.33,,,Sedang,0.1,16.8,16.84
+2026-07-21,Semarang,-6.9667,110.4167,Aktual,31.23,,,Sedang,0.2,15.0,16.84
+2026-07-22,Semarang,-6.9667,110.4167,Aktual,17.39,,,Sedang,0.7,10.7,16.84
+2026-07-23,Semarang,-6.9667,110.4167,Aktual,14.01,,,Baik,0.0,16.1,16.84
+2026-07-24,Semarang,-6.9667,110.4167,Aktual,15.59,,,Sedang,0.0,16.2,16.84
+2026-07-25,Semarang,-6.9667,110.4167,Aktual,19.73,,,Sedang,0.0,19.0,16.84
+2026-07-26,Semarang,-6.9667,110.4167,Aktual,37.63,,,Tidak Sehat (Kelompok Sensitif),0.0,13.6,16.84
+2026-07-27,Semarang,-6.9667,110.4167,Aktual,31.66,,,Sedang,0.0,16.6,16.84
+2026-07-28,Semarang,-6.9667,110.4167,Aktual,24.7,,,Sedang,0.1,17.7,16.84
+2026-07-29,Semarang,-6.9667,110.4167,Aktual,37.12,,,Tidak Sehat (Kelompok Sensitif),0.5,14.1,16.84
+2026-07-30,Semarang,-6.9667,110.4167,Aktual,47.13,,,Tidak Sehat (Kelompok Sensitif),0.7,14.2,16.84
+2026-07-31,Semarang,-6.9667,110.4167,Aktual,42.07,,,Tidak Sehat (Kelompok Sensitif),0.8,17.8,16.84
+2026-08-01,Semarang,-6.9667,110.4167,Aktual,36.78,,,Tidak Sehat (Kelompok Sensitif),0.0,16.3,16.84
+2026-08-02,Semarang,-6.9667,110.4167,Aktual,27.96,,,Sedang,0.0,15.3,16.84
+2026-08-03,Semarang,-6.9667,110.4167,Aktual,18.52,,,Sedang,1.8,18.9,16.84
+2026-08-04,Semarang,-6.9667,110.4167,Aktual,33.53,,,Sedang,0.3,14.3,16.84
+2026-08-05,Semarang,-6.9667,110.4167,Aktual,40.43,,,Tidak Sehat (Kelompok Sensitif),0.0,15.5,16.84
+2026-08-06,Semarang,-6.9667,110.4167,Aktual,18.33,,,Sedang,0.2,17.3,16.84
+2026-08-07,Semarang,-6.9667,110.4167,Aktual,29.46,,,Sedang,1.9,13.8,16.84
+2026-08-08,Semarang,-6.9667,110.4167,Aktual,35.97,,,Tidak Sehat (Kelompok Sensitif),0.4,19.4,16.84
+2026-08-09,Semarang,-6.9667,110.4167,Aktual,31.33,,,Sedang,0.0,18.4,16.84
+2026-08-10,Semarang,-6.9667,110.4167,Aktual,34.67,,,Sedang,0.0,16.7,16.84
+2026-08-11,Semarang,-6.9667,110.4167,Aktual,39.02,,,Tidak Sehat (Kelompok Sensitif),1.0,15.7,16.84
+2026-08-12,Semarang,-6.9667,110.4167,Aktual,38.0,,,Tidak Sehat (Kelompok Sensitif),0.0,15.6,16.84
+2026-08-13,Semarang,-6.9667,110.4167,Aktual,40.6,,,Tidak Sehat (Kelompok Sensitif),0.0,14.6,16.84
+2026-08-14,Semarang,-6.9667,110.4167,Aktual,42.71,,,Tidak Sehat (Kelompok Sensitif),1.0,13.2,16.84
+2026-08-15,Semarang,-6.9667,110.4167,Aktual,35.9,,,Tidak Sehat (Kelompok Sensitif),0.0,11.6,16.84
+2026-08-16,Semarang,-6.9667,110.4167,Aktual,46.05,,,Tidak Sehat (Kelompok Sensitif),0.0,15.2,16.84
+2026-08-17,Semarang,-6.9667,110.4167,Aktual,35.46,,,Tidak Sehat (Kelompok Sensitif),2.9,14.7,16.84
+2026-08-18,Semarang,-6.9667,110.4167,Aktual,37.31,,,Tidak Sehat (Kelompok Sensitif),0.3,16.5,16.84
+2026-08-19,Semarang,-6.9667,110.4167,Aktual,26.93,,,Sedang,0.5,18.0,16.84
+2026-08-20,Semarang,-6.9667,110.4167,Aktual,31.61,,,Sedang,0.0,16.3,16.84
+2026-08-21,Semarang,-6.9667,110.4167,Aktual,29.66,,,Sedang,0.1,17.6,16.84
+2026-08-22,Semarang,-6.9667,110.4167,Aktual,36.51,,,Tidak Sehat (Kelompok Sensitif),0.1,15.9,16.84
+2026-08-23,Semarang,-6.9667,110.4167,Aktual,37.1,,,Tidak Sehat (Kelompok Sensitif),0.0,14.7,16.84
+2026-08-24,Semarang,-6.9667,110.4167,Aktual,28.34,,,Sedang,0.0,19.2,16.84
+2026-08-25,Semarang,-6.9667,110.4167,Aktual,29.38,,,Sedang,0.1,20.7,16.84
+2026-08-26,Semarang,-6.9667,110.4167,Aktual,31.72,,,Sedang,0.2,16.8,16.84
+2026-08-27,Semarang,-6.9667,110.4167,Aktual,37.75,,,Tidak Sehat (Kelompok Sensitif),0.0,18.1,16.84
+2026-08-28,Semarang,-6.9667,110.4167,Aktual,23.63,,,Sedang,0.0,17.2,16.84
+2026-08-29,Semarang,-6.9667,110.4167,Aktual,30.82,,,Sedang,0.0,15.7,16.84
+2026-08-30,Semarang,-6.9667,110.4167,Aktual,26.12,,,Sedang,0.0,15.7,16.84
+2026-08-31,Semarang,-6.9667,110.4167,Aktual,28.61,,,Sedang,0.4,16.0,16.84
+2026-09-01,Semarang,-6.9667,110.4167,Aktual,39.81,,,Tidak Sehat (Kelompok Sensitif),0.0,17.4,16.84
+2026-09-02,Semarang,-6.9667,110.4167,Aktual,38.7,,,Tidak Sehat (Kelompok Sensitif),0.0,17.0,16.84
+2026-09-03,Semarang,-6.9667,110.4167,Aktual,36.37,,,Tidak Sehat (Kelompok Sensitif),0.0,15.3,16.84
+2026-09-04,Semarang,-6.9667,110.4167,Aktual,41.93,,,Tidak Sehat (Kelompok Sensitif),0.0,15.6,16.84
+2026-09-05,Semarang,-6.9667,110.4167,Aktual,22.85,,,Sedang,0.0,22.8,16.84
+2026-09-06,Semarang,-6.9667,110.4167,Aktual,20.57,,,Sedang,0.0,17.3,16.84
+2026-09-07,Semarang,-6.9667,110.4167,Aktual,28.81,,,Sedang,0.2,14.3,16.84
+2026-09-08,Semarang,-6.9667,110.4167,Aktual,39.89,,,Tidak Sehat (Kelompok Sensitif),0.3,13.5,16.84
+2026-09-09,Semarang,-6.9667,110.4167,Aktual,30.31,,,Sedang,0.5,15.9,16.84
+2026-09-10,Semarang,-6.9667,110.4167,Aktual,44.48,,,Tidak Sehat (Kelompok Sensitif),0.0,16.3,16.84
+2026-09-11,Semarang,-6.9667,110.4167,Aktual,41.8,,,Tidak Sehat (Kelompok Sensitif),2.3,14.7,16.84
+2026-09-12,Semarang,-6.9667,110.4167,Aktual,34.52,,,Sedang,0.1,19.2,16.84
+2026-09-13,Semarang,-6.9667,110.4167,Aktual,28.96,,,Sedang,0.0,19.2,16.84
+2026-09-14,Semarang,-6.9667,110.4167,Aktual,44.5,,,Tidak Sehat (Kelompok Sensitif),1.8,15.2,16.84
+2026-09-15,Semarang,-6.9667,110.4167,Aktual,30.49,,,Sedang,1.5,15.7,16.84
+2026-09-16,Semarang,-6.9667,110.4167,Aktual,34.9,,,Sedang,0.0,18.3,16.84
+2026-09-17,Semarang,-6.9667,110.4167,Aktual,35.48,,,Tidak Sehat (Kelompok Sensitif),0.3,17.2,16.84
+2026-09-18,Semarang,-6.9667,110.4167,Aktual,52.34,,,Tidak Sehat (Kelompok Sensitif),2.1,14.5,16.84
+2026-09-19,Semarang,-6.9667,110.4167,Aktual,48.0,,,Tidak Sehat (Kelompok Sensitif),2.4,14.8,16.84
+2026-09-20,Semarang,-6.9667,110.4167,Aktual,47.51,,,Tidak Sehat (Kelompok Sensitif),0.4,17.4,16.84
+2026-09-21,Semarang,-6.9667,110.4167,Aktual,27.94,,,Sedang,0.3,15.5,16.84
+2026-09-22,Semarang,-6.9667,110.4167,Aktual,39.46,,,Tidak Sehat (Kelompok Sensitif),0.1,16.0,16.84
+2026-09-23,Semarang,-6.9667,110.4167,Aktual,34.12,,,Sedang,0.0,13.6,16.84
+2026-09-24,Semarang,-6.9667,110.4167,Aktual,24.8,,,Sedang,0.2,20.9,16.84
+2026-09-25,Semarang,-6.9667,110.4167,Aktual,29.27,,,Sedang,0.0,19.8,16.84
+2026-09-26,Semarang,-6.9667,110.4167,Aktual,32.6,,,Sedang,0.3,16.4,16.84
+2026-09-27,Semarang,-6.9667,110.4167,Aktual,31.81,,,Sedang,0.9,16.3,16.84
+2026-09-28,Semarang,-6.9667,110.4167,Aktual,40.16,,,Tidak Sehat (Kelompok Sensitif),1.5,11.9,16.84
+2026-09-29,Semarang,-6.9667,110.4167,Aktual,33.12,,,Sedang,1.1,14.2,16.84
+2026-09-30,Semarang,-6.9667,110.4167,Aktual,55.08,,,Tidak Sehat,0.0,17.0,16.84
+2026-10-01,Semarang,-6.9667,110.4167,Aktual,58.0,,,Tidak Sehat,0.7,16.0,16.84
+2026-10-02,Semarang,-6.9667,110.4167,Aktual,44.67,,,Tidak Sehat (Kelompok Sensitif),0.2,16.5,16.84
+2026-10-03,Semarang,-6.9667,110.4167,Aktual,35.31,,,Tidak Sehat (Kelompok Sensitif),0.8,15.9,16.84
+2026-10-04,Semarang,-6.9667,110.4167,Aktual,45.89,,,Tidak Sehat (Kelompok Sensitif),2.5,17.3,16.84
+2026-10-05,Semarang,-6.9667,110.4167,Aktual,54.65,,,Tidak Sehat (Kelompok Sensitif),0.1,18.3,16.84
+2026-10-06,Semarang,-6.9667,110.4167,Aktual,50.68,,,Tidak Sehat (Kelompok Sensitif),0.0,15.5,16.84
+2026-10-07,Semarang,-6.9667,110.4167,Aktual,49.74,,,Tidak Sehat (Kelompok Sensitif),0.9,17.7,16.84
+2026-10-08,Semarang,-6.9667,110.4167,Aktual,38.98,,,Tidak Sehat (Kelompok Sensitif),6.5,17.5,16.84
+2026-10-09,Semarang,-6.9667,110.4167,Aktual,41.06,,,Tidak Sehat (Kelompok Sensitif),2.9,16.0,16.84
+2026-10-10,Semarang,-6.9667,110.4167,Aktual,45.37,,,Tidak Sehat (Kelompok Sensitif),0.7,13.2,16.84
+2026-10-11,Semarang,-6.9667,110.4167,Aktual,46.17,,,Tidak Sehat (Kelompok Sensitif),0.7,14.8,16.84
+2026-10-12,Semarang,-6.9667,110.4167,Aktual,51.32,,,Tidak Sehat (Kelompok Sensitif),1.4,15.0,16.84
+2026-10-13,Semarang,-6.9667,110.4167,Aktual,65.53,,,Tidak Sehat,0.0,14.3,16.84
+2026-10-14,Semarang,-6.9667,110.4167,Aktual,60.89,,,Tidak Sehat,0.0,17.0,16.84
+2026-10-15,Semarang,-6.9667,110.4167,Aktual,58.37,,,Tidak Sehat,0.0,17.1,16.84
+2026-10-16,Semarang,-6.9667,110.4167,Aktual,49.79,,,Tidak Sehat (Kelompok Sensitif),0.0,12.8,16.84
+2026-10-17,Semarang,-6.9667,110.4167,Aktual,66.62,,,Tidak Sehat,0.1,18.8,16.84
+2026-10-18,Semarang,-6.9667,110.4167,Aktual,30.02,,,Sedang,0.0,15.2,16.84
+2026-10-19,Semarang,-6.9667,110.4167,Aktual,34.4,,,Sedang,0.0,13.7,16.84
+2026-10-20,Semarang,-6.9667,110.4167,Aktual,44.98,,,Tidak Sehat (Kelompok Sensitif),0.6,12.4,16.84
+2026-10-21,Semarang,-6.9667,110.4167,Aktual,39.33,,,Tidak Sehat (Kelompok Sensitif),2.2,14.1,16.84
+2026-10-22,Semarang,-6.9667,110.4167,Aktual,54.78,,,Tidak Sehat (Kelompok Sensitif),0.2,16.1,16.84
+2026-10-23,Semarang,-6.9667,110.4167,Aktual,34.48,,,Sedang,2.0,17.4,16.84
+2026-10-24,Semarang,-6.9667,110.4167,Aktual,27.25,,,Sedang,4.6,14.6,16.84
+2026-10-25,Semarang,-6.9667,110.4167,Aktual,25.98,,,Sedang,2.1,9.7,16.84
+2026-10-26,Semarang,-6.9667,110.4167,Aktual,33.33,,,Sedang,4.0,13.2,16.84
+2026-10-27,Semarang,-6.9667,110.4167,Aktual,47.31,,,Tidak Sehat (Kelompok Sensitif),0.1,13.3,16.84
+2026-10-28,Semarang,-6.9667,110.4167,Aktual,48.92,,,Tidak Sehat (Kelompok Sensitif),2.7,10.2,16.84
+2026-10-29,Semarang,-6.9667,110.4167,Aktual,36.5,,,Tidak Sehat (Kelompok Sensitif),1.1,15.6,16.84
+2026-10-30,Semarang,-6.9667,110.4167,Aktual,37.22,,,Tidak Sehat (Kelompok Sensitif),27.2,10.5,16.84
+2026-10-31,Semarang,-6.9667,110.4167,Aktual,23.81,,,Sedang,2.4,15.4,16.84
+2026-11-01,Semarang,-6.9667,110.4167,Aktual,36.51,,,Tidak Sehat (Kelompok Sensitif),2.0,11.6,16.84
+2026-11-02,Semarang,-6.9667,110.4167,Aktual,31.92,,,Sedang,1.6,18.9,16.84
+2026-11-03,Semarang,-6.9667,110.4167,Aktual,39.52,,,Tidak Sehat (Kelompok Sensitif),0.5,15.8,16.84
+2026-11-04,Semarang,-6.9667,110.4167,Aktual,34.98,,,Sedang,0.2,11.9,16.84
+2026-11-05,Semarang,-6.9667,110.4167,Aktual,39.65,,,Tidak Sehat (Kelompok Sensitif),0.0,15.8,16.84
+2026-11-06,Semarang,-6.9667,110.4167,Aktual,52.27,,,Tidak Sehat (Kelompok Sensitif),3.5,11.9,16.84
+2026-11-07,Semarang,-6.9667,110.4167,Aktual,42.59,,,Tidak Sehat (Kelompok Sensitif),0.9,11.7,16.84
+2026-11-08,Semarang,-6.9667,110.4167,Aktual,40.73,,,Tidak Sehat (Kelompok Sensitif),0.1,15.2,16.84
+2026-11-09,Semarang,-6.9667,110.4167,Aktual,42.82,,,Tidak Sehat (Kelompok Sensitif),3.6,11.9,16.84
+2026-11-10,Semarang,-6.9667,110.4167,Aktual,38.27,,,Tidak Sehat (Kelompok Sensitif),2.9,14.3,16.84
+2026-11-11,Semarang,-6.9667,110.4167,Aktual,45.12,,,Tidak Sehat (Kelompok Sensitif),7.6,9.9,16.84
+2026-11-12,Semarang,-6.9667,110.4167,Aktual,34.94,,,Sedang,6.0,15.4,16.84
+2026-11-13,Semarang,-6.9667,110.4167,Aktual,40.26,,,Tidak Sehat (Kelompok Sensitif),2.5,14.8,16.84
+2026-11-14,Semarang,-6.9667,110.4167,Aktual,35.41,,,Tidak Sehat (Kelompok Sensitif),5.4,11.6,16.84
+2026-11-15,Semarang,-6.9667,110.4167,Aktual,46.48,,,Tidak Sehat (Kelompok Sensitif),0.8,10.8,16.84
+2026-11-16,Semarang,-6.9667,110.4167,Aktual,42.99,,,Tidak Sehat (Kelompok Sensitif),4.2,15.3,16.84
+2026-11-17,Semarang,-6.9667,110.4167,Aktual,49.32,,,Tidak Sehat (Kelompok Sensitif),7.0,12.9,16.84
+2026-11-18,Semarang,-6.9667,110.4167,Aktual,31.69,,,Sedang,14.5,13.9,16.84
+2026-11-19,Semarang,-6.9667,110.4167,Aktual,25.12,,,Sedang,15.9,10.7,16.84
+2026-11-20,Semarang,-6.9667,110.4167,Aktual,28.5,,,Sedang,4.4,10.9,16.84
+2026-11-21,Semarang,-6.9667,110.4167,Aktual,25.78,,,Sedang,12.9,8.9,16.84
+2026-11-22,Semarang,-6.9667,110.4167,Aktual,30.22,,,Sedang,3.9,12.7,16.84
+2026-11-23,Semarang,-6.9667,110.4167,Aktual,37.72,,,Tidak Sehat (Kelompok Sensitif),0.6,10.7,16.84
+2026-11-24,Semarang,-6.9667,110.4167,Aktual,25.77,,,Sedang,6.1,11.4,16.84
+2026-11-25,Semarang,-6.9667,110.4167,Aktual,29.75,,,Sedang,10.0,9.5,16.84
+2026-11-26,Semarang,-6.9667,110.4167,Aktual,28.09,,,Sedang,6.8,13.2,16.84
+2026-11-27,Semarang,-6.9667,110.4167,Aktual,29.62,,,Sedang,9.3,17.4,16.84
+2026-11-28,Semarang,-6.9667,110.4167,Aktual,34.05,,,Sedang,9.7,17.5,16.84
+2026-11-29,Semarang,-6.9667,110.4167,Aktual,31.42,,,Sedang,11.2,12.4,16.84
+2026-11-30,Semarang,-6.9667,110.4167,Aktual,38.16,,,Tidak Sehat (Kelompok Sensitif),8.5,19.9,16.84
+2026-12-01,Semarang,-6.9667,110.4167,Prediksi,35.33,19.86,50.81,Tidak Sehat (Kelompok Sensitif),7.0,9.03,16.84
+2026-12-02,Semarang,-6.9667,110.4167,Prediksi,32.39,14.52,50.27,Sedang,6.17,13.1,16.84
+2026-12-03,Semarang,-6.9667,110.4167,Prediksi,30.8,12.21,49.39,Sedang,7.4,11.0,16.84
+2026-12-04,Semarang,-6.9667,110.4167,Prediksi,31.58,12.76,50.4,Sedang,12.57,11.87,16.84
+2026-12-05,Semarang,-6.9667,110.4167,Prediksi,30.67,11.78,49.56,Sedang,7.87,10.03,16.84
+2026-12-06,Semarang,-6.9667,110.4167,Prediksi,30.47,11.56,49.39,Sedang,10.53,14.9,16.84
+2026-12-07,Semarang,-6.9667,110.4167,Prediksi,30.51,11.58,49.43,Sedang,2.13,13.37,16.84
+2026-12-08,Semarang,-6.9667,110.4167,Prediksi,30.75,11.82,49.68,Sedang,3.57,15.93,16.84
+2026-12-09,Semarang,-6.9667,110.4167,Prediksi,30.16,11.23,49.09,Sedang,6.9,12.63,16.84
+2026-12-10,Semarang,-6.9667,110.4167,Prediksi,28.7,9.77,47.63,Sedang,9.23,12.37,16.84
+2026-12-11,Semarang,-6.9667,110.4167,Prediksi,28.31,9.38,47.25,Sedang,5.7,13.63,16.84
+2026-12-12,Semarang,-6.9667,110.4167,Prediksi,26.48,7.54,45.41,Sedang,1.8,11.2,16.84
+2026-12-13,Semarang,-6.9667,110.4167,Prediksi,26.02,7.08,44.95,Sedang,1.53,14.5,16.84
+2026-12-14,Semarang,-6.9667,110.4167,Prediksi,25.97,7.03,44.9,Sedang,11.23,10.93,16.84
+2026-12-15,Semarang,-6.9667,110.4167,Prediksi,25.76,6.83,44.69,Sedang,6.57,15.43,16.84
+2026-12-16,Semarang,-6.9667,110.4167,Prediksi,24.07,5.14,43.01,Sedang,6.6,12.67,16.84
+2026-12-17,Semarang,-6.9667,110.4167,Prediksi,24.01,5.08,42.95,Sedang,3.47,13.87,16.84
+2026-12-18,Semarang,-6.9667,110.4167,Prediksi,23.4,4.47,42.33,Sedang,10.93,12.97,16.84
+2026-12-19,Semarang,-6.9667,110.4167,Prediksi,22.58,3.65,41.51,Sedang,3.23,20.6,16.84
+2026-12-20,Semarang,-6.9667,110.4167,Prediksi,21.05,2.12,39.98,Sedang,5.3,21.7,16.84
+2026-12-21,Semarang,-6.9667,110.4167,Prediksi,21.81,2.88,40.74,Sedang,0.9,19.93,16.84
+2026-12-22,Semarang,-6.9667,110.4167,Prediksi,21.8,2.87,40.73,Sedang,7.03,18.53,16.84
+2026-12-23,Semarang,-6.9667,110.4167,Prediksi,22.63,3.7,41.56,Sedang,8.67,19.0,16.84
+2026-12-24,Semarang,-6.9667,110.4167,Prediksi,22.78,3.84,41.71,Sedang,5.93,18.27,16.84
+2026-12-25,Semarang,-6.9667,110.4167,Prediksi,23.08,4.15,42.01,Sedang,7.1,17.13,16.84
+2026-12-26,Semarang,-6.9667,110.4167,Prediksi,24.0,5.06,42.93,Sedang,7.13,12.5,16.84
+2026-12-27,Semarang,-6.9667,110.4167,Prediksi,23.73,4.8,42.66,Sedang,3.6,12.77,16.84
+2026-12-28,Semarang,-6.9667,110.4167,Prediksi,22.16,3.23,41.09,Sedang,8.87,11.97,16.84
+2026-12-29,Semarang,-6.9667,110.4167,Prediksi,21.61,2.68,40.54,Sedang,8.13,13.7,16.84
+2026-12-30,Semarang,-6.9667,110.4167,Prediksi,22.86,3.93,41.79,Sedang,3.07,14.9,16.84
+2026-06-04,Surabaya,-7.2575,112.7521,Aktual,20.98,,,Sedang,0.1,17.4,24.56
+2026-06-05,Surabaya,-7.2575,112.7521,Aktual,16.19,,,Sedang,0.7,21.8,24.56
+2026-06-06,Surabaya,-7.2575,112.7521,Aktual,11.7,,,Baik,0.4,21.5,24.56
+2026-06-07,Surabaya,-7.2575,112.7521,Aktual,23.92,,,Sedang,0.0,17.8,24.56
+2026-06-08,Surabaya,-7.2575,112.7521,Aktual,36.3,,,Tidak Sehat (Kelompok Sensitif),0.0,12.3,24.56
+2026-06-09,Surabaya,-7.2575,112.7521,Aktual,32.55,,,Sedang,0.0,15.2,24.56
+2026-06-10,Surabaya,-7.2575,112.7521,Aktual,26.36,,,Sedang,0.3,12.6,24.56
+2026-06-11,Surabaya,-7.2575,112.7521,Aktual,28.68,,,Sedang,0.0,13.3,24.56
+2026-06-12,Surabaya,-7.2575,112.7521,Aktual,30.84,,,Sedang,9.5,13.5,24.56
+2026-06-13,Surabaya,-7.2575,112.7521,Aktual,42.42,,,Tidak Sehat (Kelompok Sensitif),1.2,13.4,24.56
+2026-06-14,Surabaya,-7.2575,112.7521,Aktual,30.67,,,Sedang,0.6,16.4,24.56
+2026-06-15,Surabaya,-7.2575,112.7521,Aktual,28.46,,,Sedang,0.2,16.6,24.56
+2026-06-16,Surabaya,-7.2575,112.7521,Aktual,33.55,,,Sedang,0.1,13.4,24.56
+2026-06-17,Surabaya,-7.2575,112.7521,Aktual,26.48,,,Sedang,1.1,14.5,24.56
+2026-06-18,Surabaya,-7.2575,112.7521,Aktual,29.68,,,Sedang,0.2,15.1,24.56
+2026-06-19,Surabaya,-7.2575,112.7521,Aktual,28.94,,,Sedang,0.3,15.7,24.56
+2026-06-20,Surabaya,-7.2575,112.7521,Aktual,25.43,,,Sedang,1.3,16.5,24.56
+2026-06-21,Surabaya,-7.2575,112.7521,Aktual,20.88,,,Sedang,1.9,16.0,24.56
+2026-06-22,Surabaya,-7.2575,112.7521,Aktual,16.73,,,Sedang,1.2,17.7,24.56
+2026-06-23,Surabaya,-7.2575,112.7521,Aktual,26.2,,,Sedang,1.9,14.1,24.56
+2026-06-24,Surabaya,-7.2575,112.7521,Aktual,20.98,,,Sedang,5.5,17.5,24.56
+2026-06-25,Surabaya,-7.2575,112.7521,Aktual,31.73,,,Sedang,0.5,13.9,24.56
+2026-06-26,Surabaya,-7.2575,112.7521,Aktual,28.43,,,Sedang,0.0,16.2,24.56
+2026-06-27,Surabaya,-7.2575,112.7521,Aktual,26.42,,,Sedang,0.1,16.2,24.56
+2026-06-28,Surabaya,-7.2575,112.7521,Aktual,35.05,,,Tidak Sehat (Kelompok Sensitif),0.0,12.0,24.56
+2026-06-29,Surabaya,-7.2575,112.7521,Aktual,31.52,,,Sedang,0.0,16.1,24.56
+2026-06-30,Surabaya,-7.2575,112.7521,Aktual,34.72,,,Sedang,0.0,11.2,24.56
+2026-07-01,Surabaya,-7.2575,112.7521,Aktual,40.02,,,Tidak Sehat (Kelompok Sensitif),0.0,11.3,24.56
+2026-07-02,Surabaya,-7.2575,112.7521,Aktual,26.48,,,Sedang,0.0,11.4,24.56
+2026-07-03,Surabaya,-7.2575,112.7521,Aktual,24.61,,,Sedang,0.0,14.6,24.56
+2026-07-04,Surabaya,-7.2575,112.7521,Aktual,18.35,,,Sedang,0.0,18.5,24.56
+2026-07-05,Surabaya,-7.2575,112.7521,Aktual,16.11,,,Sedang,0.4,16.6,24.56
+2026-07-06,Surabaya,-7.2575,112.7521,Aktual,27.18,,,Sedang,0.3,14.5,24.56
+2026-07-07,Surabaya,-7.2575,112.7521,Aktual,31.96,,,Sedang,0.0,20.6,24.56
+2026-07-08,Surabaya,-7.2575,112.7521,Aktual,27.14,,,Sedang,0.0,17.2,24.56
+2026-07-09,Surabaya,-7.2575,112.7521,Aktual,28.61,,,Sedang,0.0,15.6,24.56
+2026-07-10,Surabaya,-7.2575,112.7521,Aktual,25.66,,,Sedang,0.0,15.5,24.56
+2026-07-11,Surabaya,-7.2575,112.7521,Aktual,35.02,,,Tidak Sehat (Kelompok Sensitif),0.0,13.7,24.56
+2026-07-12,Surabaya,-7.2575,112.7521,Aktual,26.01,,,Sedang,0.3,13.5,24.56
+2026-07-13,Surabaya,-7.2575,112.7521,Aktual,22.27,,,Sedang,0.0,16.7,24.56
+2026-07-14,Surabaya,-7.2575,112.7521,Aktual,21.47,,,Sedang,0.0,17.1,24.56
+2026-07-15,Surabaya,-7.2575,112.7521,Aktual,18.63,,,Sedang,0.1,16.8,24.56
+2026-07-16,Surabaya,-7.2575,112.7521,Aktual,23.05,,,Sedang,0.0,16.2,24.56
+2026-07-17,Surabaya,-7.2575,112.7521,Aktual,27.88,,,Sedang,0.2,14.5,24.56
+2026-07-18,Surabaya,-7.2575,112.7521,Aktual,33.13,,,Sedang,0.1,15.5,24.56
+2026-07-19,Surabaya,-7.2575,112.7521,Aktual,35.51,,,Tidak Sehat (Kelompok Sensitif),0.0,16.5,24.56
+2026-07-20,Surabaya,-7.2575,112.7521,Aktual,27.58,,,Sedang,0.0,17.7,24.56
+2026-07-21,Surabaya,-7.2575,112.7521,Aktual,26.32,,,Sedang,0.0,15.9,24.56
+2026-07-22,Surabaya,-7.2575,112.7521,Aktual,32.9,,,Sedang,0.0,20.3,24.56
+2026-07-23,Surabaya,-7.2575,112.7521,Aktual,30.84,,,Sedang,0.0,16.2,24.56
+2026-07-24,Surabaya,-7.2575,112.7521,Aktual,28.12,,,Sedang,0.0,20.7,24.56
+2026-07-25,Surabaya,-7.2575,112.7521,Aktual,24.34,,,Sedang,0.0,18.1,24.56
+2026-07-26,Surabaya,-7.2575,112.7521,Aktual,35.33,,,Tidak Sehat (Kelompok Sensitif),0.0,16.3,24.56
+2026-07-27,Surabaya,-7.2575,112.7521,Aktual,28.62,,,Sedang,0.1,18.3,24.56
+2026-07-28,Surabaya,-7.2575,112.7521,Aktual,20.28,,,Sedang,0.1,17.5,24.56
+2026-07-29,Surabaya,-7.2575,112.7521,Aktual,29.47,,,Sedang,0.0,17.8,24.56
+2026-07-30,Surabaya,-7.2575,112.7521,Aktual,30.07,,,Sedang,0.3,18.4,24.56
+2026-07-31,Surabaya,-7.2575,112.7521,Aktual,28.46,,,Sedang,0.5,15.6,24.56
+2026-08-01,Surabaya,-7.2575,112.7521,Aktual,20.26,,,Sedang,0.6,19.3,24.56
+2026-08-02,Surabaya,-7.2575,112.7521,Aktual,13.98,,,Baik,0.7,20.5,24.56
+2026-08-03,Surabaya,-7.2575,112.7521,Aktual,12.9,,,Baik,0.6,21.8,24.56
+2026-08-04,Surabaya,-7.2575,112.7521,Aktual,17.49,,,Sedang,1.5,18.0,24.56
+2026-08-05,Surabaya,-7.2575,112.7521,Aktual,20.92,,,Sedang,0.0,18.4,24.56
+2026-08-06,Surabaya,-7.2575,112.7521,Aktual,19.04,,,Sedang,2.0,17.5,24.56
+2026-08-07,Surabaya,-7.2575,112.7521,Aktual,23.62,,,Sedang,1.9,17.6,24.56
+2026-08-08,Surabaya,-7.2575,112.7521,Aktual,32.92,,,Sedang,0.7,17.1,24.56
+2026-08-09,Surabaya,-7.2575,112.7521,Aktual,28.73,,,Sedang,0.0,17.6,24.56
+2026-08-10,Surabaya,-7.2575,112.7521,Aktual,34.38,,,Sedang,0.0,16.3,24.56
+2026-08-11,Surabaya,-7.2575,112.7521,Aktual,24.45,,,Sedang,0.0,19.4,24.56
+2026-08-12,Surabaya,-7.2575,112.7521,Aktual,24.73,,,Sedang,0.0,15.3,24.56
+2026-08-13,Surabaya,-7.2575,112.7521,Aktual,29.2,,,Sedang,0.0,16.7,24.56
+2026-08-14,Surabaya,-7.2575,112.7521,Aktual,25.98,,,Sedang,0.2,20.4,24.56
+2026-08-15,Surabaya,-7.2575,112.7521,Aktual,29.97,,,Sedang,0.0,16.8,24.56
+2026-08-16,Surabaya,-7.2575,112.7521,Aktual,27.69,,,Sedang,0.0,20.0,24.56
+2026-08-17,Surabaya,-7.2575,112.7521,Aktual,21.01,,,Sedang,0.0,17.1,24.56
+2026-08-18,Surabaya,-7.2575,112.7521,Aktual,22.49,,,Sedang,0.0,19.9,24.56
+2026-08-19,Surabaya,-7.2575,112.7521,Aktual,18.02,,,Sedang,1.6,20.8,24.56
+2026-08-20,Surabaya,-7.2575,112.7521,Aktual,20.69,,,Sedang,2.9,20.3,24.56
+2026-08-21,Surabaya,-7.2575,112.7521,Aktual,21.55,,,Sedang,0.0,18.9,24.56
+2026-08-22,Surabaya,-7.2575,112.7521,Aktual,18.01,,,Sedang,0.7,19.1,24.56
+2026-08-23,Surabaya,-7.2575,112.7521,Aktual,25.52,,,Sedang,0.0,18.5,24.56
+2026-08-24,Surabaya,-7.2575,112.7521,Aktual,27.82,,,Sedang,0.0,22.8,24.56
+2026-08-25,Surabaya,-7.2575,112.7521,Aktual,28.17,,,Sedang,0.4,18.8,24.56
+2026-08-26,Surabaya,-7.2575,112.7521,Aktual,21.64,,,Sedang,0.8,18.3,24.56
+2026-08-27,Surabaya,-7.2575,112.7521,Aktual,27.5,,,Sedang,0.1,21.2,24.56
+2026-08-28,Surabaya,-7.2575,112.7521,Aktual,30.67,,,Sedang,0.0,17.2,24.56
+2026-08-29,Surabaya,-7.2575,112.7521,Aktual,23.8,,,Sedang,0.0,21.0,24.56
+2026-08-30,Surabaya,-7.2575,112.7521,Aktual,12.5,,,Baik,2.9,19.6,24.56
+2026-08-31,Surabaya,-7.2575,112.7521,Aktual,15.5,,,Sedang,0.0,21.7,24.56
+2026-09-01,Surabaya,-7.2575,112.7521,Aktual,34.56,,,Sedang,0.0,19.1,24.56
+2026-09-02,Surabaya,-7.2575,112.7521,Aktual,25.44,,,Sedang,0.0,19.2,24.56
+2026-09-03,Surabaya,-7.2575,112.7521,Aktual,25.5,,,Sedang,0.0,17.7,24.56
+2026-09-04,Surabaya,-7.2575,112.7521,Aktual,28.29,,,Sedang,0.0,17.6,24.56
+2026-09-05,Surabaya,-7.2575,112.7521,Aktual,27.63,,,Sedang,0.0,22.6,24.56
+2026-09-06,Surabaya,-7.2575,112.7521,Aktual,29.01,,,Sedang,0.0,15.5,24.56
+2026-09-07,Surabaya,-7.2575,112.7521,Aktual,33.18,,,Sedang,0.0,19.2,24.56
+2026-09-08,Surabaya,-7.2575,112.7521,Aktual,41.73,,,Tidak Sehat (Kelompok Sensitif),0.0,17.5,24.56
+2026-09-09,Surabaya,-7.2575,112.7521,Aktual,46.05,,,Tidak Sehat (Kelompok Sensitif),0.0,15.5,24.56
+2026-09-10,Surabaya,-7.2575,112.7521,Aktual,39.92,,,Tidak Sehat (Kelompok Sensitif),0.0,17.9,24.56
+2026-09-11,Surabaya,-7.2575,112.7521,Aktual,24.45,,,Sedang,0.0,19.4,24.56
+2026-09-12,Surabaya,-7.2575,112.7521,Aktual,21.92,,,Sedang,0.2,24.1,24.56
+2026-09-13,Surabaya,-7.2575,112.7521,Aktual,23.82,,,Sedang,0.0,23.7,24.56
+2026-09-14,Surabaya,-7.2575,112.7521,Aktual,33.31,,,Sedang,0.0,21.6,24.56
+2026-09-15,Surabaya,-7.2575,112.7521,Aktual,33.65,,,Sedang,0.0,20.1,24.56
+2026-09-16,Surabaya,-7.2575,112.7521,Aktual,33.38,,,Sedang,0.2,16.5,24.56
+2026-09-17,Surabaya,-7.2575,112.7521,Aktual,42.05,,,Tidak Sehat (Kelompok Sensitif),0.7,13.4,24.56
+2026-09-18,Surabaya,-7.2575,112.7521,Aktual,20.18,,,Sedang,0.2,18.6,24.56
+2026-09-19,Surabaya,-7.2575,112.7521,Aktual,22.83,,,Sedang,0.3,20.6,24.56
+2026-09-20,Surabaya,-7.2575,112.7521,Aktual,24.96,,,Sedang,0.2,19.8,24.56
+2026-09-21,Surabaya,-7.2575,112.7521,Aktual,22.26,,,Sedang,0.0,18.1,24.56
+2026-09-22,Surabaya,-7.2575,112.7521,Aktual,28.56,,,Sedang,0.0,17.1,24.56
+2026-09-23,Surabaya,-7.2575,112.7521,Aktual,27.97,,,Sedang,0.0,18.5,24.56
+2026-09-24,Surabaya,-7.2575,112.7521,Aktual,17.24,,,Sedang,0.0,21.6,24.56
+2026-09-25,Surabaya,-7.2575,112.7521,Aktual,21.77,,,Sedang,0.0,23.5,24.56
+2026-09-26,Surabaya,-7.2575,112.7521,Aktual,21.86,,,Sedang,0.0,20.4,24.56
+2026-09-27,Surabaya,-7.2575,112.7521,Aktual,19.55,,,Sedang,0.0,19.6,24.56
+2026-09-28,Surabaya,-7.2575,112.7521,Aktual,26.08,,,Sedang,0.0,20.7,24.56
+2026-09-29,Surabaya,-7.2575,112.7521,Aktual,23.37,,,Sedang,0.0,20.6,24.56
+2026-09-30,Surabaya,-7.2575,112.7521,Aktual,37.2,,,Tidak Sehat (Kelompok Sensitif),0.0,20.4,24.56
+2026-10-01,Surabaya,-7.2575,112.7521,Aktual,49.29,,,Tidak Sehat (Kelompok Sensitif),0.0,18.1,24.56
+2026-10-02,Surabaya,-7.2575,112.7521,Aktual,37.82,,,Tidak Sehat (Kelompok Sensitif),0.0,19.6,24.56
+2026-10-03,Surabaya,-7.2575,112.7521,Aktual,40.17,,,Tidak Sehat (Kelompok Sensitif),0.0,20.1,24.56
+2026-10-04,Surabaya,-7.2575,112.7521,Aktual,37.47,,,Tidak Sehat (Kelompok Sensitif),0.0,19.3,24.56
+2026-10-05,Surabaya,-7.2575,112.7521,Aktual,38.78,,,Tidak Sehat (Kelompok Sensitif),0.0,19.0,24.56
+2026-10-06,Surabaya,-7.2575,112.7521,Aktual,47.52,,,Tidak Sehat (Kelompok Sensitif),0.0,18.0,24.56
+2026-10-07,Surabaya,-7.2575,112.7521,Aktual,56.1,,,Tidak Sehat,0.5,15.8,24.56
+2026-10-08,Surabaya,-7.2575,112.7521,Aktual,53.13,,,Tidak Sehat (Kelompok Sensitif),0.8,14.8,24.56
+2026-10-09,Surabaya,-7.2575,112.7521,Aktual,49.78,,,Tidak Sehat (Kelompok Sensitif),0.2,15.6,24.56
+2026-10-10,Surabaya,-7.2575,112.7521,Aktual,46.64,,,Tidak Sehat (Kelompok Sensitif),0.0,18.2,24.56
+2026-10-11,Surabaya,-7.2575,112.7521,Aktual,36.99,,,Tidak Sehat (Kelompok Sensitif),0.1,18.6,24.56
+2026-10-12,Surabaya,-7.2575,112.7521,Aktual,46.03,,,Tidak Sehat (Kelompok Sensitif),0.5,18.6,24.56
+2026-10-13,Surabaya,-7.2575,112.7521,Aktual,42.06,,,Tidak Sehat (Kelompok Sensitif),0.0,17.8,24.56
+2026-10-14,Surabaya,-7.2575,112.7521,Aktual,56.28,,,Tidak Sehat,0.0,22.0,24.56
+2026-10-15,Surabaya,-7.2575,112.7521,Aktual,60.08,,,Tidak Sehat,0.0,20.3,24.56
+2026-10-16,Surabaya,-7.2575,112.7521,Aktual,56.34,,,Tidak Sehat,0.0,17.2,24.56
+2026-10-17,Surabaya,-7.2575,112.7521,Aktual,56.85,,,Tidak Sehat,0.0,18.5,24.56
+2026-10-18,Surabaya,-7.2575,112.7521,Aktual,40.6,,,Tidak Sehat (Kelompok Sensitif),0.0,21.1,24.56
+2026-10-19,Surabaya,-7.2575,112.7521,Aktual,49.57,,,Tidak Sehat (Kelompok Sensitif),0.0,17.2,24.56
+2026-10-20,Surabaya,-7.2575,112.7521,Aktual,60.64,,,Tidak Sehat,0.0,15.7,24.56
+2026-10-21,Surabaya,-7.2575,112.7521,Aktual,78.69,,,Tidak Sehat,0.0,17.9,24.56
+2026-10-22,Surabaya,-7.2575,112.7521,Aktual,40.34,,,Tidak Sehat (Kelompok Sensitif),0.0,23.1,24.56
+2026-10-23,Surabaya,-7.2575,112.7521,Aktual,47.45,,,Tidak Sehat (Kelompok Sensitif),0.0,20.7,24.56
+2026-10-24,Surabaya,-7.2575,112.7521,Aktual,66.05,,,Tidak Sehat,0.0,16.5,24.56
+2026-10-25,Surabaya,-7.2575,112.7521,Aktual,52.4,,,Tidak Sehat (Kelompok Sensitif),0.0,14.6,24.56
+2026-10-26,Surabaya,-7.2575,112.7521,Aktual,63.44,,,Tidak Sehat,3.5,13.6,24.56
+2026-10-27,Surabaya,-7.2575,112.7521,Aktual,86.17,,,Tidak Sehat,4.0,9.4,24.56
+2026-10-28,Surabaya,-7.2575,112.7521,Aktual,92.64,,,Tidak Sehat,4.0,13.7,24.56
+2026-10-29,Surabaya,-7.2575,112.7521,Aktual,70.15,,,Tidak Sehat,4.4,17.1,24.56
+2026-10-30,Surabaya,-7.2575,112.7521,Aktual,63.08,,,Tidak Sehat,2.8,20.6,24.56
+2026-10-31,Surabaya,-7.2575,112.7521,Aktual,61.47,,,Tidak Sehat,0.0,16.9,24.56
+2026-11-01,Surabaya,-7.2575,112.7521,Aktual,55.82,,,Tidak Sehat,0.0,18.0,24.56
+2026-11-02,Surabaya,-7.2575,112.7521,Aktual,44.87,,,Tidak Sehat (Kelompok Sensitif),2.1,17.6,24.56
+2026-11-03,Surabaya,-7.2575,112.7521,Aktual,33.37,,,Sedang,0.0,17.4,24.56
+2026-11-04,Surabaya,-7.2575,112.7521,Aktual,34.46,,,Sedang,0.1,17.2,24.56
+2026-11-05,Surabaya,-7.2575,112.7521,Aktual,35.9,,,Tidak Sehat (Kelompok Sensitif),0.0,17.8,24.56
+2026-11-06,Surabaya,-7.2575,112.7521,Aktual,47.03,,,Tidak Sehat (Kelompok Sensitif),0.5,14.9,24.56
+2026-11-07,Surabaya,-7.2575,112.7521,Aktual,40.26,,,Tidak Sehat (Kelompok Sensitif),0.0,15.0,24.56
+2026-11-08,Surabaya,-7.2575,112.7521,Aktual,38.07,,,Tidak Sehat (Kelompok Sensitif),0.6,15.2,24.56
+2026-11-09,Surabaya,-7.2575,112.7521,Aktual,53.53,,,Tidak Sehat (Kelompok Sensitif),2.1,16.0,24.56
+2026-11-10,Surabaya,-7.2575,112.7521,Aktual,40.45,,,Tidak Sehat (Kelompok Sensitif),4.0,11.4,24.56
+2026-11-11,Surabaya,-7.2575,112.7521,Aktual,38.44,,,Tidak Sehat (Kelompok Sensitif),2.3,9.1,24.56
+2026-11-12,Surabaya,-7.2575,112.7521,Aktual,54.6,,,Tidak Sehat (Kelompok Sensitif),0.7,17.2,24.56
+2026-11-13,Surabaya,-7.2575,112.7521,Aktual,50.12,,,Tidak Sehat (Kelompok Sensitif),0.1,17.0,24.56
+2026-11-14,Surabaya,-7.2575,112.7521,Aktual,50.0,,,Tidak Sehat (Kelompok Sensitif),0.1,17.1,24.56
+2026-11-15,Surabaya,-7.2575,112.7521,Aktual,52.08,,,Tidak Sehat (Kelompok Sensitif),0.0,16.4,24.56
+2026-11-16,Surabaya,-7.2575,112.7521,Aktual,49.1,,,Tidak Sehat (Kelompok Sensitif),4.1,14.8,24.56
+2026-11-17,Surabaya,-7.2575,112.7521,Aktual,63.7,,,Tidak Sehat,3.5,13.1,24.56
+2026-11-18,Surabaya,-7.2575,112.7521,Aktual,62.26,,,Tidak Sehat,10.8,11.6,24.56
+2026-11-19,Surabaya,-7.2575,112.7521,Aktual,50.34,,,Tidak Sehat (Kelompok Sensitif),11.5,11.2,24.56
+2026-11-20,Surabaya,-7.2575,112.7521,Aktual,70.7,,,Tidak Sehat,17.1,10.3,24.56
+2026-11-21,Surabaya,-7.2575,112.7521,Aktual,67.87,,,Tidak Sehat,11.3,11.7,24.56
+2026-11-22,Surabaya,-7.2575,112.7521,Aktual,53.22,,,Tidak Sehat (Kelompok Sensitif),1.8,17.8,24.56
+2026-11-23,Surabaya,-7.2575,112.7521,Aktual,45.58,,,Tidak Sehat (Kelompok Sensitif),0.5,20.9,24.56
+2026-11-24,Surabaya,-7.2575,112.7521,Aktual,46.61,,,Tidak Sehat (Kelompok Sensitif),3.4,12.9,24.56
+2026-11-25,Surabaya,-7.2575,112.7521,Aktual,63.09,,,Tidak Sehat,7.2,15.5,24.56
+2026-11-26,Surabaya,-7.2575,112.7521,Aktual,59.58,,,Tidak Sehat,14.5,11.2,24.56
+2026-11-27,Surabaya,-7.2575,112.7521,Aktual,60.21,,,Tidak Sehat,1.1,11.0,24.56
+2026-11-28,Surabaya,-7.2575,112.7521,Aktual,26.18,,,Sedang,8.7,10.3,24.56
+2026-11-29,Surabaya,-7.2575,112.7521,Aktual,32.21,,,Sedang,5.9,11.0,24.56
+2026-11-30,Surabaya,-7.2575,112.7521,Aktual,28.95,,,Sedang,11.1,12.4,24.56
+2026-12-01,Surabaya,-7.2575,112.7521,Prediksi,41.6,22.13,61.08,Tidak Sehat (Kelompok Sensitif),8.33,9.2,24.56
+2026-12-02,Surabaya,-7.2575,112.7521,Prediksi,47.56,24.61,70.52,Tidak Sehat (Kelompok Sensitif),10.33,11.77,24.56
+2026-12-03,Surabaya,-7.2575,112.7521,Prediksi,48.59,24.21,72.98,Tidak Sehat (Kelompok Sensitif),2.77,12.03,24.56
+2026-12-04,Surabaya,-7.2575,112.7521,Prediksi,53.46,28.45,78.47,Tidak Sehat (Kelompok Sensitif),7.33,9.1,24.56
+2026-12-05,Surabaya,-7.2575,112.7521,Prediksi,51.54,26.24,76.83,Tidak Sehat (Kelompok Sensitif),6.07,13.07,24.56
+2026-12-06,Surabaya,-7.2575,112.7521,Prediksi,53.63,28.2,79.05,Tidak Sehat (Kelompok Sensitif),12.77,11.33,24.56
+2026-12-07,Surabaya,-7.2575,112.7521,Prediksi,54.3,28.82,79.78,Tidak Sehat (Kelompok Sensitif),4.77,11.3,24.56
+2026-12-08,Surabaya,-7.2575,112.7521,Prediksi,55.68,30.14,81.22,Tidak Sehat,11.83,11.97,24.56
+2026-12-09,Surabaya,-7.2575,112.7521,Prediksi,58.01,32.44,83.58,Tidak Sehat,10.2,10.27,24.56
+2026-12-10,Surabaya,-7.2575,112.7521,Prediksi,55.41,29.83,80.99,Tidak Sehat,21.03,13.0,24.56
+2026-12-11,Surabaya,-7.2575,112.7521,Prediksi,56.45,30.87,82.03,Tidak Sehat,6.4,9.2,24.56
+2026-12-12,Surabaya,-7.2575,112.7521,Prediksi,53.69,28.11,79.28,Tidak Sehat (Kelompok Sensitif),2.97,8.17,24.56
+2026-12-13,Surabaya,-7.2575,112.7521,Prediksi,51.03,25.44,76.61,Tidak Sehat (Kelompok Sensitif),9.3,11.1,24.56
+2026-12-14,Surabaya,-7.2575,112.7521,Prediksi,54.95,29.36,80.54,Tidak Sehat (Kelompok Sensitif),22.47,10.03,24.56
+2026-12-15,Surabaya,-7.2575,112.7521,Prediksi,54.99,29.4,80.59,Tidak Sehat (Kelompok Sensitif),13.0,10.57,24.56
+2026-12-16,Surabaya,-7.2575,112.7521,Prediksi,53.11,27.51,78.71,Tidak Sehat (Kelompok Sensitif),5.5,12.63,24.56
+2026-12-17,Surabaya,-7.2575,112.7521,Prediksi,50.84,25.24,76.44,Tidak Sehat (Kelompok Sensitif),4.57,12.03,24.56
+2026-12-18,Surabaya,-7.2575,112.7521,Prediksi,54.0,28.4,79.61,Tidak Sehat (Kelompok Sensitif),6.07,10.63,24.56
+2026-12-19,Surabaya,-7.2575,112.7521,Prediksi,49.33,23.72,74.93,Tidak Sehat (Kelompok Sensitif),3.3,10.83,24.56
+2026-12-20,Surabaya,-7.2575,112.7521,Prediksi,46.82,21.21,72.42,Tidak Sehat (Kelompok Sensitif),9.87,14.07,24.56
+2026-12-21,Surabaya,-7.2575,112.7521,Prediksi,49.87,24.27,75.47,Tidak Sehat (Kelompok Sensitif),8.03,12.13,24.56
+2026-12-22,Surabaya,-7.2575,112.7521,Prediksi,53.89,28.28,79.5,Tidak Sehat (Kelompok Sensitif),12.47,9.43,24.56
+2026-12-23,Surabaya,-7.2575,112.7521,Prediksi,51.74,26.13,77.35,Tidak Sehat (Kelompok Sensitif),7.43,11.33,24.56
+2026-12-24,Surabaya,-7.2575,112.7521,Prediksi,50.48,24.87,76.09,Tidak Sehat (Kelompok Sensitif),11.4,11.67,24.56
+2026-12-25,Surabaya,-7.2575,112.7521,Prediksi,51.38,25.76,76.99,Tidak Sehat (Kelompok Sensitif),10.17,11.53,24.56
+2026-12-26,Surabaya,-7.2575,112.7521,Prediksi,51.11,25.49,76.72,Tidak Sehat (Kelompok Sensitif),17.23,10.93,24.56
+2026-12-27,Surabaya,-7.2575,112.7521,Prediksi,48.25,22.64,73.87,Tidak Sehat (Kelompok Sensitif),12.87,12.73,24.56
+2026-12-28,Surabaya,-7.2575,112.7521,Prediksi,49.96,24.34,75.58,Tidak Sehat (Kelompok Sensitif),6.3,12.2,24.56
+2026-12-29,Surabaya,-7.2575,112.7521,Prediksi,50.71,25.09,76.33,Tidak Sehat (Kelompok Sensitif),3.87,12.63,24.56
+2026-12-30,Surabaya,-7.2575,112.7521,Prediksi,50.61,24.99,76.24,Tidak Sehat (Kelompok Sensitif),10.87,11.8,24.56

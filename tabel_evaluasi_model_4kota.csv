@@ -1,0 +1,17 @@
+Kota,Model,RMSE,MAE,MAPE (%)
+Bandung,Seasonal Naive (s=7),27.42,23.43,34.09
+Bandung,Holt-Winters Seasonal,18.69,15.0,18.59
+Bandung,"SARIMA(1,0,1)(1,0,1)[7]",15.04,11.16,16.92
+Bandung,Harmonic SARIMAX,13.26,9.99,14.97
+Jakarta,Seasonal Naive (s=7),23.05,18.74,24.65
+Jakarta,Holt-Winters Seasonal,19.33,16.83,18.95
+Jakarta,"SARIMA(1,0,1)(1,0,1)[7]",13.37,11.2,13.7
+Jakarta,Harmonic SARIMAX,18.81,16.05,18.18
+Semarang,Seasonal Naive (s=7),11.08,9.37,26.88
+Semarang,Holt-Winters Seasonal,9.2,7.35,18.53
+Semarang,"SARIMA(1,0,1)(1,0,1)[7]",10.38,8.43,21.08
+Semarang,Harmonic SARIMAX,8.48,6.66,16.84
+Surabaya,Seasonal Naive (s=7),27.16,22.04,54.31
+Surabaya,Holt-Winters Seasonal,19.38,16.34,42.05
+Surabaya,"SARIMA(1,0,1)(1,0,1)[7]",15.1,12.79,26.44
+Surabaya,Harmonic SARIMAX,12.26,9.51,24.56
